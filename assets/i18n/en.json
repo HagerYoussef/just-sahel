@@ -1,0 +1,4532 @@
+{
+  "seo": {
+    "defaultDescription": "JustSahel is Egypt's curated North Coast marketplace — hand-picked villas, chalets and beach houses with verified owners, transparent pricing and a concierge team on call.",
+    "home": {
+      "title": "JustSahel — North Coast Villa & Chalet Rentals in Egypt",
+      "description": "Rent hand-picked villas, chalets and beach houses across Egypt's North Coast — Marassi, Hacienda, Almaza Bay and beyond. Verified owners, transparent pricing, instant booking."
+    },
+    "properties": {
+      "title": "North Coast Villas & Chalets for Rent",
+      "description": "Browse verified Sahel rentals by compound, price and dates — private villas, family chalets and beachfront estates from Sidi Abdel Rahman to Marsa Matruh."
+    },
+    "propertyDetail": {
+      "title": "North Coast Rental",
+      "description": "View photos, amenities, availability and nightly rates for this verified North Coast rental on JustSahel."
+    },
+    "reserve": { "title": "Reserve Your Stay" },
+    "events": {
+      "title": "North Coast Events & Experiences",
+      "description": "Concerts, beach days, parties and curated experiences across Egypt's North Coast. Browse what's on this summer and book your spot in seconds."
+    },
+    "eventDetail": {
+      "title": "North Coast Event",
+      "description": "Line-up, venue, timings and ticket prices for this North Coast event on JustSahel."
+    },
+    "bookEvent": { "title": "Book Your Tickets" },
+    "about": {
+      "title": "About JustSahel",
+      "description": "How JustSahel became Egypt's most curated North Coast marketplace — our story, our verification standards and the team behind the collection."
+    },
+    "press": {
+      "title": "Press & Media",
+      "description": "Media resources, brand assets and press enquiries for JustSahel, Egypt's curated North Coast rental marketplace."
+    },
+    "careers": {
+      "title": "Careers",
+      "description": "Open roles at JustSahel — join the team building Egypt's most curated North Coast rental marketplace."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Reach the JustSahel concierge team by phone, email or message — we answer booking, listing and payment questions every day."
+    },
+    "rentersGuide": {
+      "title": "Renter's Guide",
+      "description": "Everything to know before booking a North Coast rental: how deposits work, what to check on arrival, and how JustSahel protects your stay."
+    },
+    "safety": {
+      "title": "Safety & Trust",
+      "description": "How JustSahel verifies owners and listings, handles payments securely, and keeps every North Coast stay accountable."
+    },
+    "help": {
+      "title": "Help Centre",
+      "description": "Answers to the most common questions about booking, paying, cancelling and listing on JustSahel."
+    },
+    "ownerResources": {
+      "title": "Owner Resources",
+      "description": "Guides, checklists and tools for North Coast property owners listing with JustSahel — from photography to pricing."
+    },
+    "managementPlans": {
+      "title": "Property Management Plans",
+      "description": "Full-service North Coast property management from JustSahel: guest vetting, housekeeping, maintenance and payouts handled end to end."
+    },
+    "pricing": {
+      "title": "Pricing & Fees",
+      "description": "Transparent JustSahel pricing for owners and guests — commission, payout timings and exactly what each plan includes."
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "description": "The terms governing use of JustSahel, including bookings, cancellations, payments and owner obligations."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "How JustSahel collects, uses and protects your personal data, and the choices you have over it."
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "description": "The cookies JustSahel uses, what each one does, and how to manage your preferences."
+    },
+    "login": { "title": "Sign In" },
+    "register": { "title": "Create an Account" },
+    "verifyEmail": { "title": "Verify Your Email" },
+    "forgotPassword": { "title": "Reset Your Password" },
+    "favorites": { "title": "Saved Stays" },
+    "myBookings": { "title": "My Bookings" },
+    "profile": { "title": "My Profile" },
+    "messages": { "title": "Messages" },
+    "ownerDashboard": { "title": "Owner Dashboard" },
+    "admin": { "title": "Admin" },
+    "payment": { "title": "Payment" },
+    "notFound": { "title": "Page Not Found" },
+    "forSale": {
+      "title": "North Coast Homes for Sale",
+      "description": "Villas, chalets and apartments for sale across Egypt's North Coast — verified listings, clear payment plans, and a Just Sahel team that handles every enquiry."
+    },
+    "saleDetail": {
+      "title": "North Coast Home for Sale",
+      "description": "Photos, size, delivery date and payment plan for this North Coast home for sale on JustSahel."
+    }
+  },
+  "common": {
+    "currency": "EGP",
+    "perNight": "/ night",
+    "from": "From",
+    "loading": "Loading…",
+    "search": "Search",
+    "filters": "Filters",
+    "viewAll": "View All",
+    "save": "Save",
+    "saved": "Saved",
+    "share": "Share",
+    "reserve": "Reserve",
+    "viewStay": "View Stay",
+    "subscribe": "Subscribe",
+    "next": "Next",
+    "localized": {
+      "en": "EN",
+      "ar": "AR",
+      "groupLabel": "Content language",
+      "arabicHint": "Arabic is optional — guests browsing in Arabic see the English text when it is empty.",
+      "missing": "required, still empty",
+      "filled": "has content",
+      "optional": "optional"
+    },
+    "close": "Close"
+  },
+  "reviews": {
+    "title": "Guest",
+    "titleEm": "reviews.",
+    "count_one": "{{count}} review",
+    "count_other": "{{count}} reviews",
+    "empty": "No reviews yet.",
+    "emptyHint": "Be the first to share how your stay went.",
+    "showAll": "Show all {{count}} reviews",
+    "showLess": "Show fewer"
+  },
+  "messages": {
+    "deletedUser": "Deleted user",
+    "online": "Online",
+    "loadOlder": "Load earlier messages",
+    "seen": "Seen",
+    "eyebrow": "Member Sanctuary",
+    "title": "Your conversations",
+    "subtitle": "Talk to hosts about your confirmed stays, during and after.",
+    "empty": "No conversations yet.",
+    "emptyHint": "Once a stay is confirmed, open it in My Bookings and tap 'Message host'.",
+    "noMessagesYet": "No messages here yet — say hello.",
+    "selectThread": "Select a conversation",
+    "selectThreadHint": "Pick a thread on the left to view messages.",
+    "inputPlaceholder": "Type your message…",
+    "send": "Send",
+    "sending": "Sending…",
+    "you": "You",
+    "host": "Host",
+    "connection": {
+      "liveUpdatesPaused": "New messages won't appear until you reconnect.",
+      "connecting": "Connecting…",
+      "offline": "Offline",
+      "cannotSend": "Messages can't be sent until you reconnect."
+    },
+    "errors": {
+      "rateLimited": "You're sending messages too fast. Wait a moment and try again.",
+      "needsBooking": "You can message this host once you have a confirmed booking on this property.",
+      "selfChat": "This is your own listing — there is no one to message here.",
+      "propertyMissing": "This listing is no longer available.",
+      "threadMissing": "This conversation is no longer available.",
+      "notParticipant": "You are no longer part of this conversation.",
+      "offline": "You're offline. Reconnect and try again."
+    },
+    "openProperty": "Open property",
+    "openEvent": "Open event",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "back": "Back"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "prev": "Previous page",
+    "next": "Next page",
+    "page": "Page {{n}}",
+    "summary": "Showing {{from}}–{{to}} of {{total}}"
+  },
+  "infiniteScroll": {
+    "progress": "Showing {{loaded}} of {{total}}",
+    "loadedCount": "Showing {{n}}",
+    "loading": "Loading more…",
+    "loadMore": "Load more",
+    "end": "You've reached the end"
+  },
+  "nav": {
+    "explore": "Explore",
+    "stays": "Stays",
+    "experiences": "Experiences",
+    "myBookings": "My Bookings",
+    "favorites": "Favorites",
+    "messages": "Messages",
+    "unreadMessages": "Unread messages",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "logout": "Logout",
+    "signIn": "Sign In",
+    "switchToArabic": "Switch to Arabic",
+    "switchToEnglish": "Switch to English",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "tagline": "We've got you Covered.",
+    "profile": "Profile",
+    "services": "Services",
+    "becomeHost": "Become a host",
+    "forSale": "For sale",
+    "listForSale": "List for sale"
+  },
+  "footer": {
+    "innerCircle": "The Inner Circle",
+    "headline": "Stay close to the",
+    "headlineEm": "coast.",
+    "subhead": "Quiet drops on the season's most sought-after estates, private events, and concierge-only experiences. No noise — only the Sahel.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "your@email.com",
+    "subscribeNote": "We send fewer than 6 emails a year. Unsubscribe any time.",
+    "tagline": "Egypt's most curated North Coast marketplace. Hand-picked estates, vetted owners, and a concierge that knows every cove.",
+    "location": "Sahel · Egypt",
+    "guests": "For Guests",
+    "owners": "For Owners",
+    "company": "Company",
+    "renterGuide": "Renters Guide",
+    "safety": "Safety & Trust",
+    "help": "Help Center",
+    "listProperty": "List your Property",
+    "ownerResources": "Owner Resources",
+    "managementPlans": "Management Plans",
+    "pricing": "Pricing",
+    "about": "About JustSahel",
+    "press": "Press",
+    "careers": "Careers",
+    "contact": "Contact",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "verified": "Verified",
+    "securePay": "Secure Pay",
+    "copyright": "© {{year}} JustSahel — We've got you",
+    "covered": "Covered",
+    "forSale": "Homes for sale",
+    "listForSale": "List a home for sale"
+  },
+  "hero": {
+    "eyebrow": "The Curated Sanctuary",
+    "title1": "Your Escape to",
+    "title2": "Sahelian Bliss",
+    "description": "Hand-picked private estates and managed retreats on the North Coast."
+  },
+  "heroSearch": {
+    "where": "Where",
+    "wherePlaceholder": "Search destinations...",
+    "when": "When",
+    "whenPlaceholder": "Add dates",
+    "searchAria": "Search rentals",
+    "destination": "Destination",
+    "stay": "Stay",
+    "guests": "Guests",
+    "anywhere": "Anywhere on the coast",
+    "anywhereShort": "Anywhere",
+    "allStays": "Any retreat",
+    "guestsHint": "Adults & children",
+    "guestsValue_one": "{{count}} guest",
+    "guestsValue_other": "{{count}} guests",
+    "incrementGuests": "Add a guest",
+    "decrementGuests": "Remove a guest",
+    "checkIn": "Check in",
+    "checkOut": "Check out",
+    "nights_one": "{{count}} night",
+    "nights_other": "{{count}} nights",
+    "clearDates": "Clear",
+    "prevMonth": "Previous month",
+    "nextMonth": "Next month",
+    "sheetTitle": "Find your stay",
+    "editSearch": "Edit search filters",
+    "close": "Close",
+    "clearAll": "Clear all",
+    "noDestinations": "No compound matches that name"
+  },
+  "managed": {
+    "eyebrow": "Signature Properties",
+    "title": "The Managed Collection",
+    "description": "Managed end to end by our own team.",
+    "viewAll": "View All Managed Properties"
+  },
+  "categories": {
+    "eyebrow": "Browse by Category",
+    "title": "Find your",
+    "titleEm": "retreat",
+    "description": "Villas, chalets, homes, and tables by the sea.",
+    "items": {
+      "VILLA": {
+        "label": "Luxury Villas",
+        "description": "Private estates with infinity pools & full staff"
+      },
+      "CHALET": {
+        "label": "Cozy Chalets",
+        "description": "Intimate retreats steps from the shore"
+      },
+      "HOME": {
+        "label": "Beachfront Homes",
+        "description": "Wake to the Mediterranean at your doorstep"
+      },
+      "RESTAURANT": {
+        "label": "Restaurants & Cafes",
+        "description": "The coast's most coveted tables"
+      }
+    }
+  },
+  "compounds": {
+    "eyebrow": "Exclusive Communities",
+    "title": "Featured Compounds",
+    "listings": "{{count}} Listings",
+    "imageAlt": "Holiday rentals in {{compound}}, North Coast, Egypt",
+    "viewListings": "View Listings",
+    "slider": {
+      "prev": "Previous compounds",
+      "next": "More compounds"
+    },
+    "tags": {
+      "exclusive": "Exclusive",
+      "managed": "Managed",
+      "lifestyle": "Lifestyle"
+    }
+  },
+  "mapPreview": {
+    "eyebrow": "The Coastline, Mapped",
+    "title": "Explore the",
+    "titleEm": "North Coast",
+    "description": "From Sidi Abdel Rahman to Marsa Matruh — every property pinned where it stands. Browse the Sahel by geography and find your stretch of shore.",
+    "openMap": "Open Full Map",
+    "pinned": "{{count}} properties pinned"
+  },
+  "events": {
+    "eyebrow": "What's On",
+    "title": "The season's",
+    "titleEm": "moments",
+    "description": "Concerts, sports tournaments and pool-side parties across the Sahel. Secure your tickets before they're gone.",
+    "browseAll": "Browse All Events",
+    "rotating": {
+      "tonight": "tonight.",
+      "thisWeek": "this week.",
+      "byCandlelight": "by candlelight.",
+      "underStars": "under stars.",
+      "justForYou": "just for you."
+    },
+    "slider": {
+      "prev": "Previous experience",
+      "next": "Next experience",
+      "goTo": "Go to experience {{n}}"
+    },
+    "perPerson": "/ person",
+    "categoriesByKey": {
+      "holistic": "Holistic Ritual",
+      "art": "Art & Soul",
+      "musical": "Musical Escapes",
+      "culinary": "Culinary Journeys",
+      "night": "Night Rituals",
+      "concerts": "Concerts",
+      "sports": "Sports",
+      "parties": "Parties",
+      "beach": "Beach",
+      "nightlife": "Nightlife",
+      "other": "Other"
+    },
+    "soldOut": "Sold out",
+    "filterAll": "All Events",
+    "noMatch": "No experiences match.",
+    "noMatchHint": "Try a different category to widen the search.",
+    "marketplaceEyebrow": "The Sahel Marketplace",
+    "marketplaceTitle1": "Curated",
+    "marketplaceTitleEm": "experiences",
+    "marketplaceTitle2": ", from sunrise to last light.",
+    "featuredExperience": "Featured Experience",
+    "secureAccess": "Secure Access",
+    "badges": {
+      "memberExclusive": "Member Exclusive",
+      "soldOut": "Sold Out",
+      "trending": "Trending",
+      "new": "New",
+      "featured": "Featured"
+    },
+    "newsletter": {
+      "eyebrow": "The Inner Circle",
+      "title1": "Never miss a",
+      "titleEm": "Sanctuary moment.",
+      "description": "Priority access to secret gatherings and seasonal experiences across the Sahel, hand-delivered to your inbox.",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "your@address.com",
+      "subscribe": "Subscribe"
+    },
+    "soonTitle": "Events",
+    "soonText": "Events listing page coming soon.",
+    "detailTitle": "Event Detail",
+    "detailText": "Event detail page coming soon."
+  },
+  "eventBooking": {
+    "eyebrow": "Secure Your Spot",
+    "title": "Book This Experience",
+    "subtitle": "Complete the form and choose your payment method to reserve your tickets.",
+    "optional": "optional",
+    "paymentMethod": "Payment Method",
+    "payment": {
+      "card": "Credit Card",
+      "cash": "Cash on Arrival",
+      "wallet": "Mobile Wallet"
+    },
+    "fields": {
+      "name": "Guest Name",
+      "phone": "Phone Number",
+      "tickets": "Number of Tickets",
+      "promoCode": "Promo Code",
+      "specialRequests": "Special Requests"
+    },
+    "placeholders": {
+      "name": "Full name",
+      "phone": "+20 1XX XXX XXXX",
+      "promoCode": "e.g. SAHEL25",
+      "specialRequests": "Dietary needs, accessibility, etc."
+    },
+    "errors": {
+      "tooShort": "Too short",
+      "invalidPhone": "Enter a valid phone number",
+      "required": "Required",
+      "minTickets": "At least 1 ticket",
+      "invalid": "Invalid"
+    },
+    "summary": {
+      "line": "{{price}} × {{count}} tickets",
+      "fee": "Booking fee",
+      "total": "Total"
+    },
+    "cancel": "Cancel",
+    "submit": "Reserve Tickets",
+    "toast": {
+      "success": "Tickets reserved! Check your email for confirmation.",
+      "soldOut": "Not enough spots available. Try fewer tickets.",
+      "error": "Something went wrong. Please try again."
+    }
+  },
+  "bookEvent": {
+    "back": "Back to event",
+    "eyebrow": "Reserve Tickets",
+    "title": "Confirm your tickets",
+    "titleEm": "and we'll see you there.",
+    "subtitle": "Pick how many seats and your preferred way to pay.",
+    "tickets": "Tickets",
+    "ticketsHelp": "Up to {{max}} spots left",
+    "promoCode": "Promo code",
+    "promoOptional": "optional",
+    "promoPlaceholder": "Enter promo code",
+    "specialRequests": "Special requests",
+    "specialRequestsPlaceholder": "Allergies, dietary needs, accessibility…",
+    "summaryTitle": "Order summary",
+    "summaryLine": "{{currency}} {{price}} × {{count}} tickets",
+    "summarySubtotal": "Subtotal",
+    "summaryFee": "Booking fee",
+    "summaryTotal": "Total",
+    "summaryNote": "Payment is processed securely via Paymob.",
+    "submit": "Confirm Booking",
+    "submitting": "Submitting…",
+    "paymentTitle": "Payment method",
+    "paymentSubtitle": "Choose how you'd like to pay.",
+    "paymentMethods": {
+      "CARD": "Credit / Debit Card",
+      "WALLET": "Wallet",
+      "FAWRY": "Fawry",
+      "VODAFONE_CASH": "Vodafone Cash",
+      "ORANGE_CASH": "Orange Cash",
+      "CASH_ON_ARRIVAL": "Cash on Arrival"
+    },
+    "loginToBook": "Sign in to reserve tickets",
+    "loginCta": "Sign in",
+    "success": {
+      "eyebrow": "Booking confirmed",
+      "title": "You're going!",
+      "subtitle": "We've emailed your tickets and any payment instructions.",
+      "reference": "Reference",
+      "viewBookings": "View my bookings",
+      "browseEvents": "Browse more events"
+    },
+    "toast": {
+      "success": "Tickets reserved! Check your email for confirmation.",
+      "redirecting": "Redirecting to secure payment…",
+      "soldOut": "Not enough spots available. Try fewer tickets.",
+      "error": "Something went wrong. Please try again.",
+      "noReference": "Booking sent, but no reference came back. Check My Bookings."
+    }
+  },
+  "eventDetail": {
+    "allExperiences": "All Experiences",
+    "memberExclusive": "Member Exclusive",
+    "spotsLeft": "{{count}} spots left",
+    "viewAllPhotos": "View all {{count}} photos",
+    "reviewsShort": "({{count}} reviews)",
+    "attributes": {
+      "duration": "Duration",
+      "capacity": "Capacity",
+      "date": "Date",
+      "dressCode": "Dress Code"
+    },
+    "narrativeTitle": "A practice with the",
+    "narrativeTitleEm": "first light.",
+    "narrative1": "{{name}} is a guided sensory passage — meditation, breath work, and a botanical brunch — staged on a private cove the moment the sun crests the shoreline. Twelve guests, no more.",
+    "narrative2": "Curated by {{host}} and a quiet team of practitioners, every detail — the linen cushions, the citrus tisane, the hand-blended oils — is composed to let the morning do the work.",
+    "itineraryTitle": "The",
+    "itineraryTitleEm": "itinerary.",
+    "itineraryMeta": "{{count}} acts · {{duration}}",
+    "inclusionsTitle": "What's",
+    "inclusionsTitleEm": "included.",
+    "inclusionsCount": "{{count}} elements",
+    "mapTitle": "On the",
+    "mapTitleEm": "map.",
+    "coordsAfterBooking": "Coordinates shared after booking",
+    "curatedSeating": "Curated Seating",
+    "dateTime": "Date · Time",
+    "tickets": "Tickets",
+    "guests_one": "{{count}} guest",
+    "guests_other": "{{count}} guests",
+    "change": "Change",
+    "removeTicket": "Remove ticket",
+    "addTicket": "Add ticket",
+    "reserveTickets": "Reserve Tickets",
+    "refundNote": "Tickets are non-refundable within 7 days",
+    "subtotal_one": "{{price}} × {{count}} ticket",
+    "subtotal_other": "{{price}} × {{count}} tickets",
+    "bookingFee": "Booking fee",
+    "total": "Total",
+    "hostedBy": "Hosted by {{name}}",
+    "messageHost": "Message {{name}}"
+  },
+  "concierge": {
+    "eyebrow": "The Just Sahel Difference",
+    "title": "Beyond the",
+    "titleEm": "Four Walls",
+    "description": "We don't just provide keys; we provide access. Our concierge team curates exclusive experiences that define the Sahelian lifestyle, from private beach dinners to secret cove explorations.",
+    "services": {
+      "dining": "In-Villa Gourmet Dining",
+      "yacht": "Charter Yacht Access",
+      "wellness": "Wellness & Spa Retreats"
+    },
+    "cta": "Explore Concierge Services",
+    "cardTitle": "Private Concierge",
+    "cardText": "From private chefs to yacht bookings, we manage the details so you can enjoy the moment."
+  },
+  "properties": {
+    "eyebrow": "The Curated Sanctuary",
+    "title1": "Escape to the",
+    "title2": "Sahel Shore.",
+    "description": "A private collection of villas, pavilions, and penthouses curated along Egypt's North Coast.",
+    "searchLocation": "Location",
+    "searchLocationValue": "North Coast, Egypt",
+    "searchDates": "Dates",
+    "searchDatesValue": "Add dates",
+    "searchGuests": "Guests",
+    "searchGuestsValue": "Add guests",
+    "filters": {
+      "All": "All",
+      "Beachfront": "Beachfront",
+      "Private Villas": "Private Villas",
+      "Pool Houses": "Pool Houses",
+      "Compounds": "Compounds",
+      "Restaurants": "Restaurants"
+    },
+    "resultCount_one": "{{count}} property",
+    "resultCount_other": "{{count}} properties",
+    "noMatches": "No properties match.",
+    "noMatchesHint": "Try a different filter to widen the search.",
+    "clearSearch": "Clear search",
+    "addToFavorites": "Add to favorites",
+    "removeFromFavorites": "Remove from favorites",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "coastline": "The Coastline",
+    "viewStay": "View Stay",
+    "viewStayLink": "View stay →",
+    "badges": {
+      "sanctuary": "New Sanctuary",
+      "eco": "Eco Friendly",
+      "heritage": "Heritage"
+    },
+    "sort": {
+      "label": "Sort by",
+      "newest": "Newest",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low"
+    },
+    "filterPanel": {
+      "trigger": "Filters",
+      "title": "Filters",
+      "close": "Close filters",
+      "activeCount": "Active filters: {{count}}",
+      "price": "Price per night",
+      "priceMin": "Min",
+      "priceMax": "Max",
+      "priceHint": "Nightly rate as shown on the listing.",
+      "bedrooms": "Bedrooms",
+      "any": "Any",
+      "bedroomsPlus": "{{count}}+",
+      "amenities": "Amenities",
+      "amenity": {
+        "pool": "Pool",
+        "beach": "Beach access",
+        "wifi": "Wi-Fi",
+        "ac": "Air conditioning",
+        "kitchen": "Kitchen",
+        "parking": "Parking",
+        "tv": "Smart TV",
+        "garden": "Garden"
+      },
+      "clearAll": "Clear all",
+      "showResults": "Show results ({{count}})",
+      "showResultsPlain": "Show results"
+    },
+    "viewGrid": "Grid view",
+    "viewMap": "Map view",
+    "card": {
+      "beds": "{{n}} BR",
+      "baths": "{{n}} BA"
+    }
+  },
+  "bookingForm": {
+    "eyebrow": "Reserve Your Stay",
+    "title": "Book this Sanctuary",
+    "subtitle": "Complete the details below and we'll confirm your reservation shortly.",
+    "optional": "optional",
+    "fields": {
+      "name": "Guest Name",
+      "phone": "Phone Number",
+      "checkIn": "Check-in Date",
+      "checkOut": "Check-out Date",
+      "guests": "Number of Guests",
+      "promoCode": "Promo Code",
+      "specialRequests": "Special Requests"
+    },
+    "placeholders": {
+      "name": "Full name",
+      "phone": "+20 1XX XXX XXXX",
+      "promoCode": "e.g. SAHEL25",
+      "specialRequests": "Early check-in, dietary needs, etc."
+    },
+    "errors": {
+      "tooShort": "Too short",
+      "invalidPhone": "Enter a valid phone number",
+      "required": "Required",
+      "minGuests": "At least 1 guest",
+      "checkOutAfterCheckIn": "Check-out must be after check-in",
+      "invalid": "Invalid"
+    },
+    "summary": {
+      "line": "{{price}} × {{count}} nights",
+      "note": "Taxes and fees calculated at checkout"
+    },
+    "cancel": "Cancel",
+    "submit": "Reserve Now",
+    "toast": {
+      "success": "Reservation submitted! We'll confirm shortly.",
+      "conflict": "These dates are unavailable. Please pick different dates.",
+      "error": "Something went wrong. Please try again."
+    }
+  },
+  "reserve": {
+    "back": "Back to property",
+    "eyebrow": "Reserve Your Stay",
+    "title": "Pick your dates",
+    "titleEm": "and we'll do the rest.",
+    "subtitle": "Choose check-in and check-out. Blocked days are unavailable.",
+    "calendarLegend": {
+      "available": "Available",
+      "blocked": "Unavailable",
+      "selected": "Selected",
+      "today": "Today"
+    },
+    "selectCheckIn": "Select your check-in",
+    "selectCheckOut": "Now select check-out",
+    "clearDates": "Clear dates",
+    "nights_one": "{{count}} night",
+    "nights_other": "{{count}} nights",
+    "guests": "Guests",
+    "guestsHelp": "Up to {{max}} guests",
+    "promoCode": "Promo code",
+    "promoOptional": "optional",
+    "promoPlaceholder": "Enter promo code",
+    "specialRequests": "Special requests",
+    "specialRequestsPlaceholder": "Anything we should know? Allergies, arrival time, celebrations…",
+    "summaryTitle": "Booking summary",
+    "summaryLine": "{{currency}} {{price}} × {{count}} nights",
+    "summarySubtotal": "Subtotal",
+    "summaryNote": "No charge until your host approves the request.",
+    "submit": "Request Booking",
+    "submitting": "Submitting…",
+    "rangeBlockedError": "Selected dates overlap with unavailable days. Pick different dates.",
+    "selectDatesPrompt": "Please select check-in and check-out.",
+    "loginToReserve": "Sign in to reserve",
+    "loginCta": "Sign in",
+    "success": {
+      "eyebrow": "Request submitted",
+      "title": "Your request is on its way.",
+      "subtitle": "We've notified the host. You'll get an email once they approve, then you can complete payment.",
+      "reference": "Reference"
+    },
+    "payment": {
+      "title": "Choose payment method",
+      "subtitle": "Pay securely once your host confirms.",
+      "methods": {
+        "CARD": "Credit / Debit Card",
+        "FAWRY": "Fawry",
+        "VODAFONE_CASH": "Vodafone Cash",
+        "ORANGE_CASH": "Orange Cash",
+        "CASH_ON_ARRIVAL": "Cash on Arrival"
+      },
+      "confirm": "Confirm payment method",
+      "confirmed": "Payment method saved. You'll receive instructions by email."
+    },
+    "nextSteps": {
+      "title": "What happens next",
+      "body": "Your request has been sent to the host for approval. Once approved, you can pay securely from My Bookings to confirm your stay.",
+      "browseMore": "Browse more stays"
+    },
+    "toast": {
+      "success": "Reservation submitted! We'll confirm shortly.",
+      "conflict": "These dates overlap with unavailable days. Please pick different dates.",
+      "conflictWith": "Conflict with {{from}} — {{to}}.",
+      "error": "Something went wrong. Please try again.",
+      "noReference": "Reservation sent, but no reference came back. Check My Bookings."
+    }
+  },
+  "propertyDetail": {
+    "alsoForSale": "This home is also for sale",
+    "alsoForSaleCta": "See listing",
+    "allStays": "All Stays",
+    "featured": "Featured Sanctuary",
+    "viewAllPhotos": "View all {{count}} photos",
+    "reviews": "({{count}} reviews)",
+    "attributes": {
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "features": "Features",
+      "capacity": "Capacity",
+      "area": "Area"
+    },
+    "narrativeTitle": "A conversation with the",
+    "narrativeTitleEm": "horizon.",
+    "narrative1": "Designed as a rhythmic continuation of the shoreline, {{name}} is more than a stay — it's a sensory retreat. Natural stone meets floor-to-ceiling glass, dissolving the boundary between interior luxury and the raw beauty of the Mediterranean coast.",
+    "narrative2": "Every sunrise here feels intentional. The east-facing master suite catches the first amber light; the infinity pool reflects the shifting moods of the sea. Curated seclusion with full concierge, private chef, and 24/7 security.",
+    "amenitiesTitle": "Curated",
+    "amenitiesTitleEm": "comforts.",
+    "amenitiesIncluded": "{{count}} included",
+    "amenitiesViewAll": "View all {{count}} amenities",
+    "mapTitle": "On the",
+    "mapTitleEm": "map.",
+    "mapAddressNote": "Exact address shared after booking",
+    "perSanctuary": "Per Sanctuary",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "checkInDate": "Dec 12, 2026",
+    "checkOutDate": "Dec 18, 2026",
+    "selectDates": "Select your dates",
+    "selectDatesHint": "Pick check-in and check-out on the next screen.",
+    "checkAvailability": "Check Availability",
+    "guests": "Guests",
+    "guestsValue": "2 Adults · 2 Children",
+    "reserve": "Reserve Experience",
+    "noChargeNote": "You won't be charged yet",
+    "fees": {
+      "subtotal": "{{price}} × {{nights}} nights",
+      "service": "Service fee",
+      "levy": "Sahel Conservation Levy",
+      "total": "Total"
+    },
+    "hostedBy": "Hosted by {{name}}",
+    "messageHost": "Message {{name}}",
+    "messageHostLocked": "Messaging opens once your booking on this property is confirmed",
+    "gallery": {
+      "title": "The Portfolio",
+      "eyebrow": "Photography",
+      "subtitle": "A study in light, stone and salt air — photographed across the seasons of this sanctuary.",
+      "counter": "{{current}} of {{total}}",
+      "close": "Close",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "plate": "Plate",
+      "goTo": "Go to photo {{n}}",
+      "navHint": "Navigate",
+      "closeHint": "Dismiss"
+    },
+    "amenitiesModal": {
+      "eyebrow": "The Collection",
+      "title": "Curated",
+      "titleEm": "comforts.",
+      "description": "Every detail of {{count}} amenities — designed for slow, considered stays where nothing is left to chance.",
+      "close": "Close",
+      "done": "Continue",
+      "footerLabel": "Total amenities",
+      "countShort": "{{count}} items",
+      "categories": {
+        "wellness": "Wellness & Leisure",
+        "kitchen": "Kitchen & Dining",
+        "outdoor": "Outdoor & Nature",
+        "comfort": "Comfort & Entertainment",
+        "service": "Service & Safety"
+      }
+    },
+    "shareModal": {
+      "eyebrow": "Pass it on",
+      "title": "Send a private",
+      "titleEm": "invitation.",
+      "linkLabel": "Private Link",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copySuccess": "Link copied to clipboard",
+      "copyError": "Couldn't copy link. Please try again.",
+      "orShare": "Or share via",
+      "moreOptions": "More options",
+      "nativeError": "Sharing failed. Please try again.",
+      "close": "Close",
+      "channels": {
+        "whatsapp": "WhatsApp",
+        "x": "X",
+        "facebook": "Facebook",
+        "email": "Email"
+      }
+    },
+    "viewOnGoogleMaps": "View on Google Maps"
+  },
+  "auth": {
+    "login": {
+      "eyebrowMarketing": "Private Edition · The North Coast",
+      "headline1": "Return to the",
+      "headline2": "Curated Sanctuary.",
+      "subhead": "Heritage and security woven into every stay across the Sahel — your collections, upcoming retreats, and concierge access in one place.",
+      "eyebrow": "Sign In",
+      "title": "Welcome",
+      "titleEm": "back.",
+      "description": "Access your private collections and upcoming stays.",
+      "email": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••",
+      "forgot": "Forgot password?",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "submit": "Sign In",
+      "submitting": "Signing in…",
+      "newHere": "New to JustSahel?",
+      "createAccount": "Create Account",
+      "errorInvalid": "Invalid email or password. Please try again."
+    },
+    "forgot": {
+      "eyebrowMarketing": "Reset Access · The North Coast",
+      "headline1": "Find your way",
+      "headline2": "back to the coast.",
+      "subhead": "A quiet reset for your sanctuary access. We'll send a secure link — the rest of your collection waits where you left it.",
+      "eyebrow": "Forgot Password",
+      "title": "Recover your",
+      "titleEm": "access.",
+      "description": "Enter the email tied to your membership and we'll send a secure link to set a new password.",
+      "email": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Send reset link",
+      "submitting": "Sending…",
+      "rememberPrompt": "Remembered it?",
+      "signIn": "Sign in",
+      "backToLogin": "Back to sign in",
+      "backToLoginCta": "Back to sign in",
+      "sentEyebrow": "Check your inbox",
+      "sentTitle": "A link is on its",
+      "sentTitleEm": "way.",
+      "sentBody": "If an account exists for {{email}}, you'll receive a secure reset link within a few minutes.",
+      "spamNote": "Can't find it? Check your spam or promotions folder. The link expires in 30 minutes for your security.",
+      "resend": "Resend code",
+      "resending": "Resending…",
+      "errorResend": "Couldn't resend the code. Please try again in a moment.",
+      "descriptionOtp": "Enter the email tied to your membership and we'll send a 6-digit code to reset your password.",
+      "sendCode": "Send code",
+      "codeSent": "Code sent — check your inbox.",
+      "sendError": "Couldn't send the code. Please try again.",
+      "otpEyebrow": "Enter code",
+      "otpTitle": "Set a new",
+      "otpTitleEm": "password.",
+      "otpDescription": "We sent a 6-digit code to {{email}}. Enter it below with your new password.",
+      "otpLabel": "Verification code",
+      "otpPlaceholder": "123456",
+      "otpMissing": "Enter the 6-digit code.",
+      "newPassword": "New password",
+      "newPasswordPlaceholder": "At least 8 characters",
+      "resetSubmit": "Reset password",
+      "resetSubmitting": "Resetting…",
+      "resetError": "Couldn't reset your password. Check the code and try again.",
+      "doneEyebrow": "All set",
+      "doneTitle": "Password",
+      "doneTitleEm": "updated.",
+      "doneBody": "Your password has been reset. Sign in with your new password to continue."
+    },
+    "verify": {
+      "eyebrowMarketing": "Secure Access · The North Coast",
+      "headline1": "One last",
+      "headline2": "secure step.",
+      "subhead": "We protect every membership with a quick email verification. Enter the code we just sent to activate your sanctuary access.",
+      "eyebrow": "Verify Email",
+      "title": "Confirm your",
+      "titleEm": "email.",
+      "description": "We sent a 6-digit code to {{email}}. Enter it to activate your account.",
+      "noEmail": "Start by creating your account.",
+      "otpLabel": "Verification code",
+      "otpPlaceholder": "123456",
+      "missing": "Enter the 6-digit code.",
+      "submit": "Verify & continue",
+      "submitting": "Verifying…",
+      "success": "Email verified — welcome to JustSahel.",
+      "error": "Invalid or expired code. Please try again.",
+      "resend": "Resend code",
+      "resending": "Resending…",
+      "resent": "A new code is on its way.",
+      "backToRegister": "Back to sign up",
+      "haveVerified": "Already verified?",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com"
+    },
+    "register": {
+      "eyebrowMarketing": "The North Coast · Private Edition",
+      "headline1": "Enter the",
+      "headline2": "Sanctuary.",
+      "subhead": "Experience the Sahel as it was meant to be — private, curated, and effortlessly secure.",
+      "eyebrow": "Create Account",
+      "title": "Begin your",
+      "titleEm": "journey.",
+      "description": "Apply for membership and unlock the Sahel's most curated stays.",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Omar",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Zaki",
+      "passwordPlaceholder": "At least 8 characters",
+      "termsAgree": "I agree to the",
+      "termsService": "Terms of Service",
+      "and": "and",
+      "privacyPolicy": "Privacy Policy",
+      "submit": "Join JustSahel",
+      "submitting": "Creating account…",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "errorTerms": "Please accept the Terms of Service and Privacy Policy to continue.",
+      "errorPasswordLength": "Password must be at least 8 characters.",
+      "passwordHint": "8+ characters, with an uppercase letter, a lowercase letter, a number and one of # ? ! @ $ % ^ & * -",
+      "errorPasswordWeak": "Password must be at least 8 characters and include an uppercase letter, a lowercase letter, a number and one of # ? ! @ $ % ^ & * -",
+      "errorFixFields": "Please fix the highlighted fields and try again.",
+      "errorRegister": "Registration failed. Email may already be in use.",
+      "confirmPassword": "Confirm password",
+      "phone": "Phone number",
+      "age": "Age",
+      "gender": "Gender",
+      "selectGender": "Select",
+      "male": "Male",
+      "female": "Female",
+      "errorPasswordMismatch": "Passwords don't match",
+      "errorGenderRequired": "Please select your gender",
+      "errorPhoneLength": "Phone number must be 11 digits",
+      "errorPhoneInvalid": "Enter a valid phone number for the country you selected"
+    }
+  },
+  "phoneField": {
+    "countryLabel": "Country code",
+    "searchPlaceholder": "Search country or code",
+    "noResults": "No matching country",
+    "invalid": "This number isn't valid for the selected country"
+  },
+  "notFound": {
+    "eyebrow": "Off the map",
+    "title1": "This sanctuary isn't in our",
+    "titleEm": "atlas.",
+    "description": "The page you're after may have moved, been renamed, or simply never existed. Drift back to the home shore — or browse the latest collection of curated stays.",
+    "homeCta": "Back home",
+    "exploreCta": "Browse stays"
+  },
+  "payment": {
+    "eyebrow": "Payment",
+    "reference": "Reference",
+    "viewBookings": "View my bookings",
+    "backHome": "Back home",
+    "success": {
+      "title": "Payment received",
+      "body": "Thank you — your payment was successful. Your booking is confirmed and you'll find it under My Bookings."
+    },
+    "pending": {
+      "title": "Payment processing",
+      "body": "We're confirming your payment. This can take a moment — your booking will update to Paid automatically once it clears."
+    },
+    "failed": {
+      "title": "Payment not completed",
+      "body": "Your payment was not completed. No charge was made. You can try again from My Bookings."
+    }
+  },
+  "favorites": {
+    "eyebrow": "Saved Sanctuaries",
+    "title1": "Your saved",
+    "titleEm": "sanctuaries.",
+    "description": "A private collection of stays you're keeping an eye on. Tap the heart anywhere to add or remove a place — your list lives here, only for you.",
+    "countLabel_one": "{{count}} stay saved",
+    "countLabel_other": "{{count}} stays saved",
+    "clearAll": "Clear all",
+    "clearConfirm": "Tap again to confirm",
+    "remove": "Remove from favorites",
+    "empty": {
+      "title": "No favorites yet.",
+      "body": "Tap the heart on any sanctuary to save it for later. Your collection of next escapes will gather here.",
+      "cta": "Browse stays"
+    }
+  },
+  "myBookings": {
+    "eyebrow": "Member Sanctuary",
+    "title1": "My booking",
+    "titleEm": "history.",
+    "description": "A curated record of your stays and soulful escapes across the Sahel coast.",
+    "memberSince": "Member since {{year}}",
+    "tabs": {
+      "stays": "Stays",
+      "tickets": "Event Tickets"
+    },
+    "searchPlaceholder": "Search destinations or hosts…",
+    "searchPlaceholderTickets": "Search events…",
+    "filters": {
+      "all": "All",
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "cancelled": "Cancelled / Rejected"
+    },
+    "labels": {
+      "destination": "Destination",
+      "event": "Event",
+      "duration": "Stay Duration",
+      "total": "Total",
+      "estimate": "Estimate",
+      "tickets_one": "{{count}} Ticket",
+      "tickets_other": "{{count}} Tickets",
+      "nights_one": "{{count}} Night",
+      "nights_other": "{{count}} Nights",
+      "guests_one": "{{count}} Guest",
+      "guests_other": "{{count}} Guests"
+    },
+    "status": {
+      "APPROVED": "Approved",
+      "PENDING": "Pending Confirmation",
+      "PAID": "Paid",
+      "REJECTED": "Rejected",
+      "CANCELLED": "Cancelled",
+      "PAST": "Past"
+    },
+    "actions": {
+      "viewReceipt": "View receipt",
+      "messageHost": "Message host",
+      "leaveReview": "Leave a review",
+      "bookAgain": "Book again",
+      "cancel": "Cancel booking",
+      "details": "Booking details",
+      "payNow": "Pay now"
+    },
+    "pay": {
+      "redirecting": "Redirecting to secure payment…"
+    },
+    "empty": {
+      "title": "Nothing here yet.",
+      "hint": "Try a different filter — your past stays will appear here once you've travelled with us.",
+      "ticketsHint": "When you book event tickets, they'll show up here."
+    },
+    "review": {
+      "title": "Leave a review",
+      "subtitle": "Share how your stay at {{name}} went.",
+      "ratingLabel": "Your rating",
+      "commentLabel": "Comments",
+      "commentPlaceholder": "Tell us what you loved (or what we can improve)…",
+      "submit": "Publish review",
+      "submitting": "Publishing…",
+      "submitted": "Thanks — your review is in.",
+      "cancel": "Cancel"
+    },
+    "receipt": {
+      "title": "Booking receipt",
+      "reference": "Reference",
+      "guests": "Guests",
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "nights": "Nights",
+      "tickets": "Tickets",
+      "total": "Total paid",
+      "estimate": "Estimated total",
+      "close": "Close",
+      "bookedOn": "Booked on",
+      "promoCode": "Promo code",
+      "specialRequests": "Special requests"
+    },
+    "cancel": {
+      "title": "Cancel this booking?",
+      "subtitle": "This can't be undone. The host will be notified.",
+      "confirm": "Yes, cancel booking",
+      "back": "Keep booking",
+      "submitting": "Cancelling…",
+      "toast": "Booking cancelled."
+    },
+    "message": {
+      "title": "Message the host",
+      "subtitle": "Send a private note to {{name}}.",
+      "placeholder": "Type your message…",
+      "submit": "Send message",
+      "submitting": "Sending…",
+      "sent": "Message sent.",
+      "cancel": "Cancel"
+    }
+  },
+  "profile": {
+    "eyebrow": "Member Profile",
+    "title1": "Your",
+    "titleEm": "profile.",
+    "description": "Keep your details up to date so the team can reach you about bookings.",
+    "infoTitle": "Account info",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "role": "Role",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "age": "Age",
+      "gender": "Gender",
+      "status": "Status"
+    },
+    "placeholders": {
+      "phone": "+20 1XX XXX XXXX"
+    },
+    "save": "Save changes",
+    "saving": "Saving…",
+    "saved": "Profile updated.",
+    "errorSaving": "Could not save. Try again.",
+    "errorPhoneInvalid": "Enter a valid phone number for the country you selected, or clear the field to leave it unchanged.",
+    "passwordTitle": "Change password",
+    "passwordFields": {
+      "current": "Current password",
+      "next": "New password",
+      "confirm": "Confirm new password"
+    },
+    "changePassword": "Update password",
+    "changing": "Updating…",
+    "passwordChanged": "Password updated.",
+    "errorPasswordMismatch": "New passwords don't match.",
+    "errorPasswordWeak": "New password must be at least 6 characters.",
+    "errorPasswordGeneric": "Could not update password.",
+    "logout": "Sign out",
+    "memberSince": "Member since {{date}}",
+    "notSet": "Not set",
+    "photo": "Photo",
+    "changePhoto": "Change profile photo",
+    "avatarUpdated": "Profile photo updated",
+    "errorAvatar": "Could not upload photo",
+    "errorAvatarType": "Only PNG or JPEG images are allowed",
+    "verified": "Verified account",
+    "editProfile": "Edit profile",
+    "editProfileHint": "Update your account details.",
+    "cancel": "Cancel",
+    "selectGender": "Select",
+    "male": "Male",
+    "female": "Female",
+    "passwordHint": "Choose a strong password you don’t use elsewhere.",
+    "deleteAccount": "Delete account",
+    "deleteTitle": "Delete account",
+    "deleteHint": "This permanently deletes your account and cannot be undone. Type DELETE to confirm.",
+    "deleteConfirmLabel": "Type DELETE to confirm",
+    "deleteConfirm": "Delete account",
+    "deleteSuccess": "Your account has been deleted",
+    "deleteError": "Could not delete account"
+  },
+  "owner": {
+    "dashboardTitle": "Owner Dashboard",
+    "dashboardSoon": "Dashboard coming soon.",
+    "newProperty": {
+      "eyebrow": "Submit a Sanctuary",
+      "title1": "List your",
+      "titleEm": "next sanctuary.",
+      "description": "Four quiet steps to bring a new estate into the Just Sahel collection. Submissions are reviewed within two business days.",
+      "editEyebrow": "Edit Listing",
+      "editTitle1": "Update your",
+      "editTitleEm": "listing.",
+      "editDescription": "Refresh any detail of an existing property — your verification documents stay on file unless you replace them.",
+      "saveChanges": "Save changes",
+      "savedToast": "Listing updated.",
+      "adminManagedToast": "Managed listing submitted — it appears in the catalogue once approved.",
+      "missingProperty": "We couldn't find that listing.",
+      "stepLabel": "Step {{current}} of {{total}}",
+      "back": "Back",
+      "continue": "Continue",
+      "submit": "Submit for review",
+      "submitting": "Submitting…",
+      "saveDraft": "Save as draft",
+      "exit": "Exit form",
+      "draftSaved": "Draft saved",
+      "draftRestoredTitle": "We brought your listing back",
+      "draftRestoredBody": "Everything you had entered was restored, including the photos and verification documents you had attached.",
+      "draftDiscard": "Start over",
+      "draftKeep": "Keep it",
+      "validation": {
+        "title": "Please complete this step",
+        "fix": "A few details still need your attention before continuing.",
+        "fileTooLarge": "{{name}} is over the 10 MB limit. Please upload a smaller file.",
+        "titleEn": "An English name of at least {{min}} characters is required.",
+        "descriptionEn": "An English description of at least {{min}} characters is required.",
+        "compoundEn": "An English compound name is required.",
+        "fileNotImage": "{{name}} is not a supported image. Upload a JPG or PNG.",
+        "fileNotDoc": "{{name}} is not a supported file. Upload a JPG, PNG or PDF.",
+        "idDocRequired": "Upload a photo or PDF of your national ID.",
+        "ownerDocRequired": "Upload the ownership document.",
+        "typeRequired": "Choose the property type.",
+        "mapsUrlRequired": "Paste the Google Maps link for the property.",
+        "mapsUrlInvalid": "That is not a Google Maps link. Share the place from Google Maps and paste the link here.",
+        "mapsUrlUnresolved": "We could not read a location from that link. Open the place in Google Maps and copy the link from the address bar.",
+        "mapsUrlShortUnresolved": "We could not open that short link. Open it in Google Maps and paste the full link from the address bar instead.",
+        "priceRequired": "Enter a nightly price greater than 0.",
+        "amenitiesRequired": "Select at least one amenity.",
+        "photosMin": "Add at least {{min}} photos of the property."
+      },
+      "steps": {
+        "foundation": "Foundation",
+        "details": "Details",
+        "photos": "Photos",
+        "plan": "Management"
+      },
+      "stepIntros": {
+        "foundation": "Verification & identity",
+        "details": "Spaces & amenities",
+        "photos": "Photography",
+        "plan": "Choose your plan"
+      },
+      "foundation": {
+        "eyebrow": "Step 01 · Foundation",
+        "title": "Verify your",
+        "titleEm": "ownership.",
+        "eyebrowVerified": "Step 01 · Foundation",
+        "titleVerified": "The",
+        "titleEmVerified": "essentials.",
+        "descriptionVerified": "Ownership is already verified for this listing. Update the name, compound, type or story below.",
+        "docsOnFile": "Ownership verified — documents on file.",
+        "docClose": "Close preview",
+        "docMissing": "Not uploaded",
+        "docFailed": "Preview unavailable",
+        "docOpenPdf": "Open PDF",
+        "description": "Every Just Sahel listing is hand-verified. Upload clean copies of your ID and proof of ownership, then introduce the property.",
+        "fileNote": "PNG, JPG or PDF · up to 10 MB each",
+        "idLabel": "National ID",
+        "idHelp": "A clear photo or PDF of both sides — names, photo and number must be legible.",
+        "idDrop": "Drop your ID (image or PDF), or click to browse",
+        "ownerLabel": "Ownership Document",
+        "ownerHelp": "Title deed, utility contract, or notarised lease showing you as the rightful owner. An image or a PDF both work.",
+        "ownerDrop": "Drop the ownership document (image or PDF), or click to browse",
+        "browse": "Browse files",
+        "remove": "Remove file",
+        "titleLabel": "Property Title",
+        "titlePlaceholder": "Villa Azura on the dune",
+        "titleHelp": "The name guests will see — keep it short and evocative.",
+        "typeLabel": "Property Type",
+        "typeHelp": "Pick the closest match. You can refine sub-categories later with our concierge team.",
+        "types": {
+          "VILLA": "Villa",
+          "CHALET": "Chalet",
+          "HOME": "Beachfront Home",
+          "RESTAURANT": "Restaurant"
+        },
+        "typeDescriptions": {
+          "VILLA": "Standalone estate, usually with a private pool.",
+          "CHALET": "Compact retreat inside a private compound.",
+          "HOME": "Family home with direct or near-shore access.",
+          "RESTAURANT": "Eatery or beach club open to bookings."
+        },
+        "compoundLabel": "Compound",
+        "compoundPlaceholder": "Search or select the compound",
+        "compoundHelp": "Start typing to find the gated community the property sits inside — or type a new name.",
+        "descriptionLabel": "Story & Description",
+        "descriptionPlaceholder": "Describe the architecture, the views, the rituals — the moments only this place can give a guest.",
+        "descriptionHelp": "Aim for 60–120 words. Speak to atmosphere and detail rather than amenities.",
+        "bilingualHint": "Switch each field between EN and AR. Arabic is optional — leave it blank and Arabic guests will see your English text.",
+        "titlePlaceholderAr": "Name of the listing in Arabic",
+        "descriptionPlaceholderAr": "Describe the place in Arabic",
+        "compoundOther": "Another compound (type it in)",
+        "compoundUseTyped": "Use “{{name}}” as a new compound",
+        "compoundNoResults": "No compound matches that name.",
+        "compoundClear": "Clear compound",
+        "compoundNameLabel": "Compound name",
+        "compoundPlaceholderEn": "e.g. Hacienda Bay",
+        "compoundPlaceholderAr": "e.g. هاسيندا باي"
+      },
+      "details": {
+        "eyebrow": "Step 02 · Details",
+        "title": "Map the",
+        "titleEm": "experience.",
+        "description": "Drop the location, the layout, and the comforts you offer. We use this to match the right travellers to your sanctuary.",
+        "mapsLabel": "Google Maps Link",
+        "mapsPlaceholder": "https://maps.app.goo.gl/…",
+        "mapsHelp": "Open the property in Google Maps, tap Share → Copy Link, then paste it here. An \"Embed a map\" link or iframe works too — we read the exact pin from it.",
+        "mapsResolving": "Opening the link and reading the location…",
+        "mapsPinned": "Pinned at {{lat}}, {{lng}}",
+        "mapsOpen": "Open in Maps",
+        "mapsPreviewTitle": "Map preview of the property location",
+        "mapsPreviewHint": "Check the pin sits on the property. If it does not, share the exact place from Google Maps again.",
+        "capacityLabel": "Capacity",
+        "capacityHelp": "Set the layout exactly as a guest would experience it.",
+        "bedrooms": "Bedrooms",
+        "bathrooms": "Bathrooms",
+        "maxGuests": "Max Guests",
+        "decrease": "Decrease",
+        "increase": "Increase",
+        "priceLabel": "Owner Base Price",
+        "pricePlaceholder": "0",
+        "perNight": "per night",
+        "priceHelp": "What you receive per night, before our 20% guest-facing markup. This figure is never shown to travellers.",
+        "amenitiesLabel": "Amenities",
+        "amenitiesHelp": "Toggle every comfort that genuinely lives at the property — guests notice missing details first.",
+        "amenities": {
+          "pool": "Private Pool",
+          "beach": "Beach Access",
+          "wifi": "High-speed Wi-Fi",
+          "parking": "Private Parking",
+          "kitchen": "Full Kitchen",
+          "ac": "Air Conditioning",
+          "tv": "Smart TV",
+          "garden": "Garden / Terrace"
+        }
+      },
+      "photos": {
+        "eyebrow": "Step 03 · Photography",
+        "title": "Show the",
+        "titleEm": "place itself.",
+        "description": "Upload at least six photos in landscape. Lead with the hero — the first image becomes the cover across the platform.",
+        "dropTitle": "Drop photos here",
+        "dropHint": "PNG or JPG, up to 10 MB each. Drag the tiles to reorder.",
+        "dropCta": "Browse photos",
+        "primary": "Cover photo",
+        "setPrimary": "Set as cover",
+        "moveLeft": "Move earlier",
+        "moveRight": "Move later",
+        "removePhoto": "Remove photo",
+        "photoCount_one": "{{count}} photo selected",
+        "photoCount_other": "{{count}} photos selected",
+        "minHint": "Add at least 6 photos for a polished listing.",
+        "currentTitle_one": "{{count}} photo on this listing",
+        "currentTitle_other": "{{count}} photos on this listing",
+        "currentHint": "These are the photos guests see now. New uploads are added to this gallery — delete any you no longer want.",
+        "pendingRemoval_one": "{{count}} photo will be deleted on save",
+        "pendingRemoval_other": "{{count}} photos will be deleted on save",
+        "undoRemove": "Undo",
+        "lastPhotoError": "A listing needs at least one photo.",
+        "tipsTitle": "What we look for",
+        "tips": {
+          "horizon": "Wide shots that show how the spaces meet the horizon.",
+          "natural": "Daylight only — no flash, no heavy filters.",
+          "details": "A few tight details: textures, the pool edge, breakfast on the table.",
+          "people": "No people in frame — guests want to project themselves in."
+        }
+      },
+      "plan": {
+        "eyebrow": "Step 04 · Management",
+        "title": "Pick your",
+        "titleEm": "stewardship.",
+        "description": "How much of the day-to-day do you want us to carry? You can change plans between stays.",
+        "free": "Free",
+        "perStay": "per stay",
+        "perMonth": "per month",
+        "selectPlan": "Select",
+        "selected": "Selected",
+        "recommended": "Recommended",
+        "plans": {
+          "none": {
+            "name": "Self-Managed",
+            "tagline": "You handle every stay end-to-end.",
+            "bullets": [
+              "Full control of guest communication",
+              "Direct payouts after every booking",
+              "Listed in our verified collection"
+            ]
+          },
+          "perBooking": {
+            "name": "Per Booking",
+            "tagline": "Concierge cover, only for the stays you choose.",
+            "bullets": [
+              "Professional cleaning before and after the stay",
+              "24/7 guest support during the booking",
+              "Local maintenance call-out if needed"
+            ]
+          },
+          "oneMonth": {
+            "name": "1-Month Premium",
+            "tagline": "Hands-off operations for one full month.",
+            "bullets": [
+              "Cleaning · 24/7 support · Maintenance",
+              "Marketing & featured listing badge",
+              "Revenue optimisation per market trends",
+              "Dedicated property steward"
+            ]
+          },
+          "twoMonth": {
+            "name": "2-Month Signature",
+            "tagline": "Peak-season cover with sharper margins.",
+            "bullets": [
+              "Everything in 1-Month Premium",
+              "Priority placement in featured collections",
+              "Quarterly performance review",
+              "Saves 5,000 EGP versus monthly billing"
+            ]
+          },
+          "threeMonth": {
+            "name": "3-Month Sanctuary",
+            "tagline": "Full Sahel-season management with the best yield.",
+            "bullets": [
+              "Everything in 2-Month Signature",
+              "Seasonal photoshoot refresh included",
+              "Concierge experiences pre-bundled",
+              "Saves 10,000 EGP versus monthly billing"
+            ]
+          }
+        },
+        "summaryTitle": "Listing summary",
+        "summaryHint": "Double-check the essentials before submitting.",
+        "summary": {
+          "title": "Title",
+          "type": "Type",
+          "compound": "Compound",
+          "capacity": "Capacity",
+          "guestPrice": "Guest price",
+          "amenities": "Amenities",
+          "photos": "Photos",
+          "plan": "Management plan",
+          "guests_one": "{{count}} guest",
+          "guests_other": "{{count}} guests",
+          "rooms_one": "{{count}} bedroom",
+          "rooms_other": "{{count}} bedrooms",
+          "baths_one": "{{count}} bathroom",
+          "baths_other": "{{count}} bathrooms",
+          "amenityCount_one": "{{count}} amenity",
+          "amenityCount_other": "{{count}} amenities",
+          "photoCount_one": "{{count}} photo",
+          "photoCount_other": "{{count}} photos",
+          "missing": "—"
+        },
+        "markupNote": "Guests see {{markup}} per night — your base price plus our 20% platform fee."
+      },
+      "success": {
+        "eyebrow": "Submitted for review",
+        "title": "Welcome to the",
+        "titleEm": "collection.",
+        "body": "Our verification team reviews submissions within 48 hours. You'll receive an email the moment your sanctuary goes live.",
+        "etaLabel": "Review window",
+        "etaValue": "Within 48 hours",
+        "statusLabel": "Status",
+        "statusValue": "Pending review",
+        "dashboardCta": "Back to dashboard",
+        "anotherCta": "List another property"
+      },
+      "errorToast": "Could not submit listing"
+    },
+    "eyebrow": "Owner Console",
+    "title1": "Your",
+    "titleEm": "dashboard.",
+    "review": {
+      "eyebrow": "Submitted for review",
+      "title": "Your listing is with our verification team.",
+      "body": "We review new submissions within 48 hours. You'll get an email the moment it goes live — until then it stays under Listings as Pending.",
+      "hostNote": "Once your first listing is approved you become a Just Sahel host, and bookings, earnings and payouts open up here.",
+      "awaiting": "Awaiting approval"
+    },
+    "welcome": "Welcome back, {{name}} — track your listings, bookings, and availability.",
+    "fallbackName": "Owner",
+    "tabs": {
+      "overview": "Overview",
+      "listings": "Listings",
+      "calendar": "Calendar",
+      "bookings": "Bookings",
+      "earnings": "Earnings",
+      "sale": "For sale"
+    },
+    "sale": {
+      "title": "Homes for",
+      "titleEm": "sale.",
+      "subtitle": "Track your sale listings: their review status, how many people viewed them and how many registered interest.",
+      "newCta": "List a property for sale",
+      "teamNote": "Our team contacts interested buyers for you and keeps you posted. Buyer contact details stay with Just Sahel.",
+      "searchPlaceholder": "Search your sale listings…",
+      "filters": {
+        "all": "All"
+      },
+      "columns": {
+        "listing": "Listing",
+        "status": "Status",
+        "price": "Asking price",
+        "views": "Views",
+        "interested": "Interested",
+        "lastInterest": "Last interest",
+        "actions": "Actions"
+      },
+      "views_one": "{{n}} view",
+      "views_other": "{{n}} views",
+      "interested_one": "{{n}} interested",
+      "interested_other": "{{n}} interested",
+      "never": "No interest yet",
+      "priceHidden": "Shown as “Price on request”",
+      "rejectionReason": "Reason:",
+      "changed": "Changes under review",
+      "inactive": "Paused by our team",
+      "view": "View public page",
+      "edit": "Edit",
+      "resubmit": "Resubmit",
+      "resubmitted": "Sent back for review.",
+      "archive": "Archive",
+      "archiveConfirm": "Archive this sale listing? It leaves the public page and can't be restored.",
+      "archived": "“{{title}}” archived.",
+      "actionError": "Could not update this listing",
+      "empty": "No sale listings here",
+      "emptyHint": "List a home for sale and our team will review it and handle interested buyers.",
+      "loadError": "Could not load your sale listings",
+      "retry": "Try again",
+      "stats": {
+        "listings": "Sale listings",
+        "listingsHelp": "Every listing you've submitted for sale.",
+        "live": "Live",
+        "liveHelp": "Approved and visible to buyers.",
+        "views": "Views",
+        "viewsHelp": "Page views across all your listings.",
+        "interested": "Interested",
+        "interestedHelp_one": "{{n}} in the last 7 days.",
+        "interestedHelp_other": "{{n}} in the last 7 days."
+      }
+    },
+    "newListing": "Add new property",
+    "stats": {
+      "totalEyebrow": "Total properties",
+      "approvedEyebrow": "Approved",
+      "pendingEyebrow": "Pending review",
+      "rejectedEyebrow": "Rejected",
+      "totalHelp": "Every listing you've submitted.",
+      "approvedHelp": "Live and bookable on the platform.",
+      "pendingHelp": "Awaiting admin review.",
+      "rejectedHelp": "See the reason on each listing."
+    },
+    "bookings": {
+      "title": "Incoming",
+      "titleEm": "bookings.",
+      "subtitle": "Review and approve or reject guest reservations across your properties.",
+      "filters": {
+        "all": "All",
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "PAID": "Paid",
+        "REJECTED": "Rejected",
+        "CANCELLED": "Cancelled"
+      },
+      "columns": {
+        "guest": "Guest",
+        "property": "Property",
+        "dates": "Dates",
+        "guests": "Guests",
+        "payout": "Your payout",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "statuses": {
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "PAID": "Paid",
+        "REJECTED": "Rejected",
+        "CANCELLED": "Cancelled"
+      },
+      "approve": "Approve",
+      "reject": "Reject",
+      "rejectModalTitle": "Reject booking",
+      "rejectReasonLabel": "Reason (for your reference)",
+      "rejectReasonPlaceholder": "Dates already blocked, property unavailable…",
+      "rejectConfirm": "Confirm rejection",
+      "cancel": "Cancel",
+      "empty": "No bookings match.",
+      "emptyHint": "Try a different filter to see other reservations.",
+      "loadError": "Could not load bookings.",
+      "toast": {
+        "approved": "{{name}}'s booking approved.",
+        "rejected": "{{name}}'s booking rejected."
+      },
+      "rejectReasonNote": "This reason is shared with the guest, so keep it clear and polite.",
+      "rejectReasonTooShort": "Please write at least {{min}} characters so the guest understands the decision.",
+      "rejectReasonTooLong": "Please keep the reason under {{max}} characters."
+    },
+    "properties": {
+      "title": "Your",
+      "titleEm": "listings.",
+      "subtitle": "Track approval status, edit details, or remove a listing.",
+      "searchPlaceholder": "Search properties or compounds…",
+      "filters": {
+        "all": "All",
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "ARCHIVED": "Archived"
+      },
+      "columns": {
+        "property": "Property",
+        "type": "Type",
+        "compound": "Compound",
+        "price": "Price",
+        "status": "Status",
+        "managed": "Managed",
+        "actions": "Actions"
+      },
+      "statuses": {
+        "PENDING": "Pending review",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "ARCHIVED": "Archived"
+      },
+      "managed": "Managed",
+      "selfManaged": "Self-managed",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteConfirm": "Delete this listing? It will be archived and removed from the platform.",
+      "rejectionReason": "Rejection reason",
+      "empty": "No properties match.",
+      "emptyHint": "Try a different filter to widen the search, or add a new property.",
+      "toast": {
+        "deleted": "{{name}} archived."
+      },
+      "basePrice": "Base",
+      "guestPrice": "Guest"
+    },
+    "calendar": {
+      "title": "Property",
+      "titleEm": "calendar.",
+      "selectProperty": "Property",
+      "noApproved": "Approved listings are required before you can manage a calendar.",
+      "subtitle": "Bookings, blocked dates, and seasonal pricing in one view.",
+      "prevMonth": "Previous month",
+      "nextMonth": "Next month",
+      "blocked": "Blocked",
+      "booked": "Booked",
+      "reserved": "Reserved (approved booking)",
+      "available": "Available",
+      "addBlock": "Block dates",
+      "removeBlock": "Remove",
+      "blockReason": "Reason",
+      "blockReasonPlaceholder": "Maintenance, personal use, renovation…",
+      "blockStart": "Start date",
+      "blockEnd": "End date",
+      "blockAdded": "Dates blocked.",
+      "blockRemoved": "Block removed.",
+      "blockError": "Could not update blocked dates.",
+      "dayDetail": "Day detail",
+      "noEvents": "No events this day",
+      "cancel": "Cancel",
+      "submitting": "Saving…",
+      "months": {
+        "0": "January",
+        "1": "February",
+        "2": "March",
+        "3": "April",
+        "4": "May",
+        "5": "June",
+        "6": "July",
+        "7": "August",
+        "8": "September",
+        "9": "October",
+        "10": "November",
+        "11": "December"
+      },
+      "weekDays": {
+        "0": "Sun",
+        "1": "Mon",
+        "2": "Tue",
+        "3": "Wed",
+        "4": "Thu",
+        "5": "Fri",
+        "6": "Sat"
+      }
+    },
+    "loadError": "Could not load your properties",
+    "balance": {
+      "label": "Available balance",
+      "hint": "Credited when a guest pays for a reservation, not when you approve it.",
+      "pending": "pending admin approval"
+    },
+    "withdraw": {
+      "cta": "Request withdrawal",
+      "title": "Request a withdrawal",
+      "hint": "The admin will review your request and contact you to arrange the payout.",
+      "debitHint": "Your balance is only debited once an admin approves this request. Pending requests count against what you can request next.",
+      "available": "Available",
+      "amountPlaceholder": "Amount",
+      "notesLabel": "Notes (optional)",
+      "notesPlaceholder": "Bank account, wallet number, or anything the admin should know",
+      "cancel": "Cancel",
+      "submit": "Send request",
+      "requested": "Withdrawal request sent to admin",
+      "failed": "Could not send your request",
+      "tooMuch": "Amount exceeds your available balance",
+      "status": {
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected"
+      }
+    },
+    "earnings": {
+      "title": "Your",
+      "titleEm": "earnings",
+      "subtitle": "Every paid reservation and every balance movement, in one place.",
+      "loadError": "Could not load your earnings.",
+      "errorTitle": "We could not load your earnings",
+      "retry": "Try again",
+      "empty": "No earnings yet",
+      "emptyHint": "Payouts land here once a guest pays.",
+      "stats": {
+        "gross": "Gross revenue",
+        "grossHelp": "What guests paid in total.",
+        "payout": "Your payout",
+        "payoutHelp": "Your share after platform fees.",
+        "fees": "Platform fees",
+        "feesHelp": "JustSahel service commission.",
+        "count": "Bookings",
+        "countHelp": "Reservations counted above.",
+        "credited": "Credited",
+        "creditedHelp": "Added when a guest pays.",
+        "withdrawn": "Withdrawn",
+        "withdrawnHelp": "Taken out on admin approval.",
+        "net": "Net balance",
+        "netHelp": "What is available to withdraw."
+      },
+      "bookings": {
+        "title": "Bookings",
+        "subtitle": "How each reservation splits between fees and your payout.",
+        "empty": "No paid reservations yet.",
+        "unknownProperty": "Property",
+        "columns": {
+          "property": "Property",
+          "guest": "Guest",
+          "dates": "Dates",
+          "gross": "Gross",
+          "fee": "Fee",
+          "payout": "Payout",
+          "status": "Status"
+        }
+      },
+      "ledger": {
+        "title": "Ledger",
+        "subtitle": "Every movement on your balance, newest first.",
+        "empty": "Nothing has moved on your balance yet.",
+        "columns": {
+          "date": "Date",
+          "type": "Type",
+          "note": "Note",
+          "amount": "Amount",
+          "balance": "Balance after"
+        },
+        "types": {
+          "BOOKING_EARNING": "Booking earning",
+          "WITHDRAWAL_PAID": "Withdrawal paid",
+          "ADJUSTMENT": "Adjustment"
+        }
+      }
+    }
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "eyebrow": "Editorial Office",
+    "title1": "The admin",
+    "titleEm": "ledger.",
+    "welcome": "Welcome back, {{name}} — every sanctuary that joins the collection passes through your desk.",
+    "fallbackName": "Sahel Editor",
+    "roleLabel": "Administrator",
+    "tabs": {
+      "pending": "Pending",
+      "bookings": "Bookings",
+      "listings": "Listings",
+      "events": "Events",
+      "payments": "Payments",
+      "users": "Users",
+      "analytics": "Analytics",
+      "withdrawals": "Withdrawals",
+      "reviews": "Reviews",
+      "sales": "Sales",
+      "leads": "Leads"
+    },
+    "sales": {
+      "title": "Sale listings review",
+      "subtitle": "Approve new sale listings, accept sellers' edits and mark homes sold. Sellers are emailed on every decision.",
+      "searchPlaceholder": "Search title, compound or seller…",
+      "filters": {
+        "PENDING": "Pending",
+        "REREVIEW": "Re-review",
+        "APPROVED": "Live",
+        "REJECTED": "Rejected",
+        "SOLD": "Sold",
+        "ARCHIVED": "Archived",
+        "all": "All"
+      },
+      "columns": {
+        "seller": "Seller",
+        "listing": "Listing",
+        "price": "Price",
+        "submitted": "Submitted",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "stats": {
+        "pending": "Awaiting review",
+        "pendingHelp": "New listings plus live ones edited since approval.",
+        "live": "Live listings",
+        "liveHelp": "Approved and visible to buyers.",
+        "sold": "Sold",
+        "soldHelp": "Marked sold by the team."
+      },
+      "empty": "Nothing here",
+      "emptyHint": "No sale listings match this filter.",
+      "loadError": "Could not load sale listings",
+      "retry": "Try again",
+      "changed": "Changed since review",
+      "inactive": "Deactivated",
+      "priceOnRequestTag": "Price on request (hidden publicly)",
+      "reviewCta": "Review",
+      "approve": "Approve",
+      "approveChanges": "Approve changes",
+      "reject": "Reject",
+      "markSold": "Mark sold",
+      "reopen": "Reopen",
+      "reopenConfirm": "Reopen this listing? It goes back to live and the recorded sold price is cleared.",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "archive": "Archive",
+      "archiveConfirm": "Archive this sale listing? It leaves the public page for good.",
+      "cancel": "Cancel",
+      "emailNote": "The seller is emailed when you approve, reject or mark the listing sold.",
+      "rejectTitle": "Reject this sale listing",
+      "rejectSubtitle": "Tell {{name}} what to fix in “{{title}}”. They can edit it and resubmit.",
+      "rejectSubtitleNoName": "Explain what to fix in “{{title}}”.",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "The photos are too dark, and the delivery date doesn't match the compound's schedule…",
+      "reasonHint": "At least 3 characters ({{n}}/{{max}}).",
+      "rejectEmailNote": "Your reason is emailed to the seller immediately.",
+      "rejectConfirm": "Confirm rejection",
+      "markSoldTitle": "Mark as sold",
+      "markSoldHint": "“{{title}}” stays public with a Sold badge, and buyers can no longer register interest.",
+      "soldPrice": "Final price (optional)",
+      "soldPricePlaceholder": "e.g. 12500000",
+      "soldPriceHint": "Only the team sees this. Leave it empty if unknown.",
+      "confirmSold": "Mark sold",
+      "closeLeads_one": "Mark {{n}} open lead lost",
+      "closeLeads_other": "Mark {{n}} open leads lost",
+      "closeLeadsConfirm_one": "Close {{n}} open lead as lost?",
+      "closeLeadsConfirm_other": "Close {{n}} open leads as lost?",
+      "closeLeadsReason": "Listing sold",
+      "toast": {
+        "approved": "“{{title}}” approved.",
+        "rejected": "“{{title}}” rejected. The seller has been emailed.",
+        "sold": "“{{title}}” marked sold.",
+        "reopened": "“{{title}}” is live again.",
+        "activated": "“{{title}}” activated.",
+        "deactivated": "“{{title}}” deactivated.",
+        "archived": "“{{title}}” archived.",
+        "error": "Could not update this listing",
+        "leadsClosed_one": "{{n}} lead closed.",
+        "leadsClosed_other": "{{n}} leads closed.",
+        "leadsClosedPartial": "Closed {{closed}}; {{failed}} could not be updated."
+      },
+      "review": {
+        "kicker": "Sale listing review",
+        "submittedOn": "Submitted {{when}}",
+        "publicPage": "Public page",
+        "changedFields": "Changed since approval",
+        "facts": "Facts",
+        "price": "Asking price",
+        "priceOnRequest": "The seller chose “Price on request”: buyers never see this price.",
+        "soldPrice": "Sold for",
+        "type": "Type",
+        "compound": "Compound",
+        "area": "Area",
+        "garden": "Garden",
+        "rooms": "Rooms",
+        "bedsValue_one": "{{n}} bedroom",
+        "bedsValue_other": "{{n}} bedrooms",
+        "bathsValue_one": "{{n}} bathroom",
+        "bathsValue_other": "{{n}} bathrooms",
+        "finishing": "Finishing",
+        "delivery": "Delivery",
+        "payment": "Payment",
+        "market": "Market",
+        "location": "Location",
+        "openMap": "Open map",
+        "rental": "Rental twin",
+        "rentalHidden": "Linked (not public)",
+        "views": "Views",
+        "seller": "Seller",
+        "ownerGone": "Seller account deleted",
+        "leads_one": "{{n}} lead",
+        "leads_other": "{{n}} leads",
+        "openLeads": "Open leads",
+        "photos_one": "{{n}} photo",
+        "photos_other": "{{n}} photos",
+        "cover": "Cover",
+        "previousReject": "Previous rejection reason",
+        "loadError": "Could not load this listing"
+      }
+    },
+    "leads": {
+      "title": "Buyer",
+      "titleEm": "leads.",
+      "subtitle": "Everyone who registered interest in a home for sale. Only admins see these contact details — sellers get counts only.",
+      "count_one": "{{n}} lead",
+      "count_other": "{{n}} leads",
+      "overdue_one": "{{n}} new lead waiting over 24 hours",
+      "overdue_other": "{{n}} new leads waiting over 24 hours",
+      "filters": {
+        "all": "All",
+        "search": "Search name, email or phone…",
+        "listing": "Listing",
+        "allListings": "All listings",
+        "selectedListing": "Selected listing",
+        "purpose": "Purpose",
+        "anyPurpose": "Any purpose",
+        "payment": "Payment",
+        "anyPayment": "Any payment",
+        "timeline": "Timeline",
+        "anyTimeline": "Any timeline",
+        "from": "From",
+        "to": "To",
+        "sort": "Sort",
+        "newest": "Newest first",
+        "oldest": "Oldest first",
+        "clear": "Clear filters"
+      },
+      "columns": {
+        "created": "Received",
+        "name": "Name",
+        "listing": "Listing",
+        "purposes": "Purpose",
+        "budget": "Budget",
+        "timeline": "Timeline",
+        "status": "Status",
+        "contact": "Contact"
+      },
+      "budgetFrom": "from {{amount}}",
+      "budgetUpTo": "up to {{amount}}",
+      "repeatTag_one": "submitted {{n}} time",
+      "repeatTag_other": "submitted {{n}} times",
+      "notesCount_one": "{{n}} note",
+      "notesCount_other": "{{n}} notes",
+      "export": "Export CSV",
+      "exported": "CSV downloaded.",
+      "exportTruncated": "CSV downloaded — first 5,000 rows only. Narrow the filters to get the rest.",
+      "exportError": "Could not export the leads",
+      "sendDigest": "Send digest now",
+      "digestSent": "Digest sent: {{leads}} to {{admins}}.",
+      "digestLeads_one": "{{n}} new lead",
+      "digestLeads_other": "{{n}} new leads",
+      "digestAdmins_one": "{{n}} admin",
+      "digestAdmins_other": "{{n}} admins",
+      "digestNone": "No new leads — no digest was sent.",
+      "empty": "No leads yet",
+      "emptyHint": "Leads appear here when buyers register interest on a live listing.",
+      "emptyFiltered": "No leads match these filters.",
+      "loadError": "Could not load leads",
+      "retry": "Try again",
+      "error": "Could not update this lead",
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "whatsappText": "Hello {{name}}, this is Just Sahel about your interest in “{{title}}”.",
+      "emailSubject": "Your interest in “{{title}}” — Just Sahel",
+      "setStatus": "Move to",
+      "statusNote": "Note (optional)",
+      "statusNotePlaceholder": "What happened? This is added to the notes.",
+      "lostReason": "Lost reason",
+      "lostReasonPlaceholder": "Bought elsewhere, budget too low…",
+      "lostReasonShort": "The lost reason needs at least 3 characters.",
+      "updateStatus": "Move to {{status}}",
+      "statusUpdated": "Lead moved to {{status}}.",
+      "history": "Status history",
+      "notes": {
+        "title_one": "Notes ({{n}})",
+        "title_other": "Notes ({{n}})",
+        "empty": "No notes yet.",
+        "placeholder": "Add a note for the team…",
+        "add": "Add note",
+        "added": "Note added.",
+        "system": "System",
+        "appendOnly": "Notes can't be edited or deleted"
+      },
+      "deleteLead": "Delete lead (privacy request)",
+      "deleteConfirm": "Permanently delete {{name}}'s lead? Use this only for a privacy or erasure request. It cannot be undone.",
+      "deleted": "Lead deleted.",
+      "drawer": {
+        "kicker": "Buyer lead",
+        "received": "Received {{when}}",
+        "loadError": "Could not load this lead",
+        "contact": "Contact",
+        "phone": "Phone",
+        "emailLabel": "Email",
+        "method": "Prefers",
+        "time": "Best time",
+        "locale": "Language",
+        "localeValue": {
+          "en": "English",
+          "ar": "Arabic"
+        },
+        "submissions": "Submissions",
+        "repeat_one": "{{n}} · last {{when}}",
+        "repeat_other": "{{n}} · last {{when}}",
+        "firstContacted": "First contacted",
+        "account": "Account",
+        "hasAccount": "Submitted while signed in",
+        "lookingFor": "Looking for",
+        "purposes": "Purpose",
+        "household": "Household",
+        "children": "Children",
+        "childrenN_one": "{{n}} child",
+        "childrenN_other": "{{n}} children",
+        "elderly": "Elderly / accessibility needs",
+        "pets": "Pets",
+        "budget": "Budget",
+        "payment": "Payment",
+        "timeline": "Timeline",
+        "details": "In their words",
+        "notSaid": "Not said",
+        "message": "Message to the team",
+        "listing": "Listing",
+        "openAdminListing": "Open in admin",
+        "openPublic": "Public page",
+        "seller": "Seller",
+        "listingGone": "Listing no longer exists"
+      }
+    },
+    "listings": {
+      "title": "Property",
+      "titleEm": "catalogue.",
+      "subtitle": "Manage every listing across the platform — toggle managed status, edit, and add JustSahel-branded properties.",
+      "searchPlaceholder": "Search properties or owners…",
+      "createManaged": "New managed listing",
+      "filters": {
+        "all": "All",
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "ARCHIVED": "Archived"
+      },
+      "columns": {
+        "property": "Property",
+        "type": "Type",
+        "compound": "Compound",
+        "owner": "Owner",
+        "price": "Price",
+        "plan": "Plan",
+        "status": "Status",
+        "managed": "Managed",
+        "visibility": "Visibility",
+        "actions": "Actions"
+      },
+      "statuses": {
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "ARCHIVED": "Archived"
+      },
+      "basePrice": "Owner: {{price}}",
+      "guestPrice": "Guest: {{price}}",
+      "managed": "Managed",
+      "selfManaged": "Self",
+      "toggleOn": "Enable management",
+      "toggleOff": "Disable management",
+      "enabled": "Enabled",
+      "disabled": "Disabled",
+      "enableHint": "Enable this listing — it returns to the public catalogue.",
+      "disableHint": "Disable this listing — it is hidden from guests and stops taking bookings.",
+      "edit": "Edit",
+      "delete": "Delete",
+      "removeTitle": "Delete this listing?",
+      "removeBody": "{{title}} will be removed from the platform and its pending and approved bookings will be cancelled. This cannot be undone.",
+      "confirmRemove": "Delete listing",
+      "deleting": "Deleting…",
+      "cancel": "Cancel",
+      "empty": "No listings match.",
+      "emptyHint": "Try a different filter to widen the search.",
+      "toast": {
+        "managed": "{{title}} is now managed by JustSahel.",
+        "unmanaged": "{{title}} switched to self-managed.",
+        "enabled": "{{title}} is live again.",
+        "disabled": "{{title}} is hidden from guests.",
+        "deleted": "{{title}} was deleted.",
+        "error": "Update failed.",
+        "profitUpdated": "Profit updated."
+      },
+      "profitPct": "Profit %"
+    },
+    "events": {
+      "title": "Event",
+      "titleEm": "calendar.",
+      "subtitle": "Create, edit, and manage ticketed experiences across the Sahel.",
+      "create": "New Event",
+      "createEyebrow": "New event",
+      "createTitle": "Create a new event",
+      "editEyebrow": "Edit event",
+      "editTitle": "Update event details",
+      "publish": "Save event",
+      "save": "Save changes",
+      "cancel": "Cancel",
+      "close": "Close",
+      "edit": "Edit",
+      "delete": "Delete",
+      "removeTitle": "Remove this event?",
+      "removeBody": "Removing an event also clears its ticket history. This cannot be undone.",
+      "confirmRemove": "Remove event",
+      "searchPlaceholder": "Search events…",
+      "filters": {
+        "all": "All",
+        "UPCOMING": "Upcoming",
+        "ENDED": "Ended"
+      },
+      "columns": {
+        "event": "Event",
+        "category": "Category",
+        "date": "Date",
+        "venue": "Venue",
+        "price": "Price",
+        "tickets": "Tickets",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "statuses": {
+        "UPCOMING": "Upcoming",
+        "ENDED": "Ended"
+      },
+      "categories": {
+        "CONCERT": "Concert",
+        "SPORTS": "Sports",
+        "PARTY": "Party",
+        "BEACH": "Beach",
+        "NIGHTLIFE": "Nightlife",
+        "OTHER": "Other"
+      },
+      "form": {
+        "nameEn": "Event name (English)",
+        "nameAr": "Event name (Arabic)",
+        "category": "Category",
+        "date": "Date",
+        "time": "Time",
+        "venue": "Venue",
+        "price": "Ticket price (EGP)",
+        "capacity": "Capacity",
+        "coverImage": "Cover image",
+        "description": "Description",
+        "name": "Event name",
+        "bilingualHint": "Switch each field between EN and AR. Arabic is optional — leave it blank and Arabic guests will see the English text."
+      },
+      "placeholders": {
+        "nameEn": "e.g. Sunrise Awakening Ritual",
+        "nameAr": "مثال: طقس استيقاظ شروق الشمس",
+        "venue": "Almaza Bay — Sunrise Deck",
+        "description": "Tell guests what to expect, what to bring, and any rules…",
+        "venueAr": "Venue in Arabic",
+        "descriptionAr": "Describe the event in Arabic"
+      },
+      "validation": {
+        "title": "A few fields need attention.",
+        "fix": "Add both EN/AR names, a venue, a description (10+ chars), and valid date, time, price, and capacity.",
+        "titleEn": "An English name of at least {{min}} characters is required.",
+        "descriptionEn": "An English description of at least {{min}} characters is required.",
+        "venueEn": "An English venue is required."
+      },
+      "cover": {
+        "title": "Drop a cover image",
+        "hint": "PNG or JPG, up to 10MB. Wide landscape works best.",
+        "cta": "Choose image",
+        "replace": "Replace cover",
+        "remove": "Remove cover"
+      },
+      "gallery": {
+        "label": "Event gallery",
+        "hint": "Add up to a dozen extra photos — venue, past editions, food, ambience. Drag to reorder.",
+        "dropTitle": "Drop more photos or click to browse",
+        "cta": "Add photos",
+        "count": "{{count}} photos",
+        "cover": "Cover",
+        "makeCover": "Use as cover",
+        "moveLeft": "Move left",
+        "moveRight": "Move right",
+        "remove": "Remove"
+      },
+      "coverInvalid": "Please choose an image file.",
+      "coverTooLarge": "{{name}} is over the 10MB limit.",
+      "coverReadFailed": "Could not read that image. Try another file.",
+      "formIntro": "Set the headline details, pricing, and a cover image. Guests will see this exactly as you publish it.",
+      "exit": "Exit",
+      "back": "Back to admin",
+      "submitting": "Saving…",
+      "viewTickets": "Tickets",
+      "missingEvent": "We couldn't find that event.",
+      "tickets": {
+        "eyebrow": "Ticket orders",
+        "totalSold": "Sold",
+        "totalRevenue": "Revenue",
+        "orders": "Orders",
+        "count": "{{count}} tickets",
+        "empty": "No tickets yet.",
+        "emptyHint": "Once guests buy, their orders appear here."
+      },
+      "payment": {
+        "CARD": "Card",
+        "WALLET": "Wallet",
+        "FAWRY": "Fawry",
+        "VODAFONE_CASH": "Vodafone Cash",
+        "ORANGE_CASH": "Orange Cash",
+        "CASH_ON_ARRIVAL": "Cash"
+      },
+      "paymentStatus": {
+        "PAID": "Paid",
+        "PENDING": "Pending",
+        "FAILED": "Failed",
+        "REFUNDED": "Refunded"
+      },
+      "empty": "No events match.",
+      "emptyHint": "Try a different filter to widen the search.",
+      "toast": {
+        "created": "{{title}} has been added.",
+        "updated": "{{title}} has been updated.",
+        "removed": "{{title}} has been removed.",
+        "saveFailed": "Something went wrong. Please try again."
+      }
+    },
+    "stats": {
+      "pendingEyebrow": "Pending Review",
+      "pendingHelp": "Submissions awaiting your verdict.",
+      "approvedEyebrow": "Approved",
+      "approvedHelp": "Live on the platform.",
+      "rejectedEyebrow": "Rejected",
+      "rejectedHelp": "Returned to owners with feedback."
+    },
+    "pending": {
+      "title": "Listings awaiting review",
+      "subtitle": "Verify identity, ownership, and editorial fit before approving.",
+      "searchPlaceholder": "Search owners or properties…",
+      "filters": {
+        "all": "All",
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "ARCHIVED": "Archived"
+      },
+      "empty": "No listings match.",
+      "emptyHint": "Try a different filter to widen the search.",
+      "columns": {
+        "owner": "Owner",
+        "property": "Property",
+        "type": "Type",
+        "submitted": "Submitted",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "statuses": {
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected",
+        "ARCHIVED": "Archived"
+      },
+      "viewDocs": "Review listing",
+      "approve": "Approve",
+      "reject": "Reject",
+      "changedSinceReview": "Edited since approval",
+      "approveChanges": "Approve changes"
+    },
+    "types": {
+      "VILLA": "Villa",
+      "CHALET": "Chalet",
+      "HOME": "Beachfront Home",
+      "RESTAURANT": "Restaurant"
+    },
+    "docs": {
+      "title": "Listing review",
+      "subtitle": "Confirm identity, ownership, and editorial fit before approving.",
+      "submittedBy": "Submitted by {{name}}",
+      "submittedOn": "Submitted {{when}}",
+      "detailsTitle": "Property details",
+      "docsTitle": "Verification & media",
+      "compound": "Compound",
+      "type": "Type",
+      "plan": "Management plan",
+      "basePrice": "Owner base price (per night)",
+      "guestPrice": "Guest-facing price",
+      "guestPriceValue": "{{price}} ({{multiplier}}× markup)",
+      "location": "Coordinates",
+      "capacity": "{{beds}} beds · {{baths}} baths · {{guests}} guests",
+      "idLabel": "National ID",
+      "ownershipLabel": "Ownership Document",
+      "photosLabel": "Property photos · {{count}}",
+      "viewFull": "Open original",
+      "viewAll": "View all",
+      "morePhotos": "+{{count}} more",
+      "prevPhoto": "Previous photo",
+      "nextPhoto": "Next photo",
+      "docMissing": "Not uploaded",
+      "docFailed": "Preview unavailable",
+      "pdfDoc": "PDF document",
+      "previousReject": "Previous rejection note",
+      "emailNote": "Approving or rejecting sends an automated email to the owner.",
+      "close": "Close",
+      "approve": "Approve listing",
+      "reject": "Reject listing"
+    },
+    "reject": {
+      "title": "Reject this listing",
+      "subtitle": "Tell {{name}} what to fix. They'll receive an email with your note and can resubmit.",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "We need a clearer photo of the title deed, and at least 3 daylight images of the living area…",
+      "minHint": "Aim for at least 30 characters so the owner has something concrete to act on.",
+      "emailNote": "Your note will be emailed to the owner immediately.",
+      "cancel": "Cancel",
+      "confirm": "Confirm rejection"
+    },
+    "toasts": {
+      "approved": "{{title}} is now live — owner notified.",
+      "rejected": "{{title}} sent back with notes — owner notified.",
+      "error": "Could not update the listing"
+    },
+    "bookings": {
+      "title": "All bookings",
+      "subtitle": "Every property booking request across all owners.",
+      "searchPlaceholder": "Search by guest, owner, property, or reference…",
+      "filters": {
+        "all": "All",
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "PAID": "Paid",
+        "REJECTED": "Rejected",
+        "CANCELLED": "Cancelled"
+      },
+      "statuses": {
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "PAID": "Paid",
+        "REJECTED": "Rejected",
+        "CANCELLED": "Cancelled"
+      },
+      "columns": {
+        "reference": "Reference",
+        "guest": "Guest",
+        "property": "Property",
+        "dates": "Dates",
+        "guests": "Guests",
+        "total": "Total",
+        "status": "Status",
+        "actions": "Actions",
+        "requested": "Requested"
+      },
+      "ownerLabel": "Owner: {{name}}",
+      "nights": "{{count}} nights",
+      "approve": "Approve",
+      "reject": "Reject",
+      "rejectTitle": "Reject this booking",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "Dates already booked, owner blocked the calendar…",
+      "rejectConfirm": "Reject booking",
+      "cancel": "Cancel",
+      "noActions": "—",
+      "emailNote": "The guest is emailed with your note.",
+      "empty": "No bookings match.",
+      "emptyHint": "Try a different filter or search.",
+      "toast": {
+        "approved": "Booking for {{name}} approved.",
+        "rejected": "Booking for {{name}} rejected — guest notified."
+      },
+      "error": "Could not update booking",
+      "promo": "Promo",
+      "reasonTag": "Reason",
+      "reasonTooShort": "Please write at least {{min}} characters so the guest understands the decision.",
+      "reasonTooLong": "Please keep the reason under {{max}} characters.",
+      "split": {
+        "owner": "Owner",
+        "fee": "Fee"
+      }
+    },
+    "payments": {
+      "title": "Payments",
+      "subtitle": "Every ticket transaction across all events.",
+      "searchPlaceholder": "Search by reference, guest, or event…",
+      "empty": "No payments match.",
+      "emptyHint": "Try a different filter or search.",
+      "noRevenue": "No paid transactions yet.",
+      "unknownEvent": "(deleted event)",
+      "ticketCount": "{{count}} tickets",
+      "refundConfirm": "Refund this payment? This removes the order entirely.",
+      "stats": {
+        "revenueEyebrow": "Net revenue",
+        "revenueHelp": "{{count}} paid orders.",
+        "pendingEyebrow": "Pending",
+        "pendingHelp": "{{revenue}} awaiting capture.",
+        "failedEyebrow": "Failed",
+        "failedHelp": "Needs follow-up with the guest.",
+        "ordersEyebrow": "All orders",
+        "ordersHelp": "Across every event."
+      },
+      "mixTitle": "Revenue by payment method",
+      "mixSubtitle": "Share of paid revenue per channel.",
+      "statusFilters": {
+        "all": "All",
+        "PAID": "Paid",
+        "PENDING": "Pending",
+        "FAILED": "Failed"
+      },
+      "statuses": {
+        "PAID": "Paid",
+        "PENDING": "Pending",
+        "FAILED": "Failed",
+        "REFUNDED": "Refunded"
+      },
+      "methodFilters": {
+        "all": "All methods"
+      },
+      "columns": {
+        "reference": "Reference",
+        "event": "Event",
+        "guest": "Guest",
+        "method": "Method",
+        "amount": "Amount",
+        "date": "Date",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "markPaid": "Mark paid",
+      "markFailed": "Mark failed",
+      "refund": "Refund",
+      "toast": {
+        "markedPaid": "Marked as paid.",
+        "markedFailed": "Marked as failed.",
+        "refunded": "Order refunded and removed."
+      },
+      "methodUnknown": "Payment method is not recorded for event bookings — it is chosen on the payment provider’s page."
+    },
+    "users": {
+      "title": "Platform members",
+      "subtitle": "Manage members, owners, and admins across the platform.",
+      "searchPlaceholder": "Search by name or email…",
+      "empty": "No users match.",
+      "emptyHint": "Try a different filter to widen the search.",
+      "filters": {
+        "all": "All Roles",
+        "USER": "Users",
+        "OWNER": "Owners",
+        "ADMIN": "Admins",
+        "ACTIVE": "Active",
+        "SUSPENDED": "Suspended"
+      },
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "joined": "Joined",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "roles": {
+        "USER": "User",
+        "OWNER": "Owner",
+        "ADMIN": "Admin"
+      },
+      "statuses": {
+        "ACTIVE": "Active",
+        "SUSPENDED": "Suspended"
+      },
+      "deactivate": "Suspend",
+      "reactivate": "Reactivate",
+      "suspendTitle": "Suspend this account",
+      "suspendBody": "Suspending {{name}} blocks them from signing in.",
+      "cascadeNote": "The owner will be signed out and blocked from signing in. Their listings stay visible — archive them separately if needed.",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "Repeated policy violations, fraud signals, owner request…",
+      "confirmSuspend": "Confirm suspension",
+      "cancel": "Cancel",
+      "close": "Close",
+      "stats": {
+        "totalEyebrow": "Total Users",
+        "activeEyebrow": "Active",
+        "suspendedEyebrow": "Suspended",
+        "adminsEyebrow": "Admins"
+      },
+      "toasts": {
+        "deactivated": "{{name}} has been suspended.",
+        "reactivated": "{{name}} has been reactivated."
+      },
+      "balanceLabel": "balance",
+      "error": "Could not update user"
+    },
+    "analytics": {
+      "sales": {
+        "title": "Sale marketplace",
+        "live": "Live sale listings",
+        "pending": "Awaiting review",
+        "sold": "Sold",
+        "leads": "Buyer leads",
+        "newLeads": "New leads",
+        "wonLeads": "Won"
+      },
+      "title": "Platform analytics",
+      "subtitle": "Health of the marketplace at a glance.",
+      "noData": "Not enough data yet.",
+      "cards": {
+        "totalProperties": "Live Listings",
+        "totalPropertiesHelp": "Approved & live in the catalogue.",
+        "totalBookings": "Property Bookings",
+        "totalBookingsHelp": "Approved revenue {{revenue}}.",
+        "eventSales": "Event Sales",
+        "eventSalesHelp": "From {{count}} published events.",
+        "pendingReview": "Pending Review",
+        "pendingReviewHelp": "Listings waiting on the editorial desk.",
+        "totalUsers": "Total users",
+        "totalUsersHelp": "Registered accounts across the platform"
+      },
+      "topCompoundsTitle": "Top compounds by demand",
+      "topCompoundsSubtitle": "By approved bookings — falls back to live listing count.",
+      "categoriesTitle": "Catalogue mix",
+      "categoriesSubtitle": "Share of approved listings per category.",
+      "bookingStatus": {
+        "title": "Bookings by status",
+        "pending": "Pending",
+        "approved": "Approved",
+        "paid": "Paid"
+      }
+    },
+    "withdrawals": {
+      "errors": {
+        "INSUFFICIENT_BALANCE": "The owner's balance no longer covers this request. It stays pending.",
+        "OWNER_NOT_ELIGIBLE": "This account is no longer an owner, so the payout cannot be approved. It stays pending.",
+        "USER_NOT_FOUND": "The owner's account no longer exists, so the payout cannot be approved. It stays pending."
+      },
+      "title": "Withdrawal requests",
+      "subtitle": "Approving debits the owner's balance and writes a ledger entry. You still pay the owner out-of-band. Rejecting changes nothing but the status.",
+      "filters": {
+        "all": "All",
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected"
+      },
+      "loadError": "Could not load withdrawal requests",
+      "retry": "Try again",
+      "empty": "No withdrawal requests yet",
+      "columns": {
+        "owner": "Owner",
+        "amount": "Amount",
+        "requested": "Requested",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "status": {
+        "PENDING": "Pending",
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected"
+      },
+      "decidedOn": "Decided",
+      "approve": "Approve",
+      "reject": "Reject",
+      "done": "Settled",
+      "rejectTitle": "Reject this request",
+      "rejectHint": "No balance is moved. Add an optional note so the owner knows why.",
+      "notesPlaceholder": "Reason (optional)",
+      "cancel": "Cancel",
+      "rejectConfirm": "Confirm rejection",
+      "approvedToast": "Approved — the owner's balance has been debited.",
+      "rejectedToast": "Withdrawal rejected",
+      "error": "Could not update this request"
+    },
+    "reviews": {
+      "title": "Reviews",
+      "subtitle": "Every guest review across all properties, newest first.",
+      "searchPlaceholder": "Search reviewer, property or comment",
+      "empty": "No reviews yet",
+      "emptyHint": "Guest reviews appear here as soon as they are submitted.",
+      "error": "Could not load reviews",
+      "unknownUser": "Deleted user",
+      "unknownProperty": "Removed listing",
+      "filters": {
+        "all": "All",
+        "stars_one": "{{count}} star",
+        "stars_other": "{{count}} stars"
+      },
+      "columns": {
+        "reviewer": "Reviewer",
+        "property": "Property",
+        "rating": "Rating",
+        "comment": "Comment",
+        "date": "Date"
+      },
+      "stats": {
+        "totalEyebrow": "Total Reviews",
+        "averageEyebrow": "Average Rating",
+        "fiveStarEyebrow": "Five Star",
+        "lowRatedEyebrow": "Low Rated"
+      }
+    }
+  },
+  "legal": {
+    "lastUpdated": "Last updated",
+    "contents": "Contents",
+    "questionsEyebrow": "Questions?",
+    "questionsBody": "Our legal team replies to every email within three business days."
+  },
+  "terms": {
+    "eyebrow": "Terms of Service",
+    "title1": "The agreement that",
+    "titleEm": "shapes our platform.",
+    "intro": "These Terms govern your use of JustSahel — whether you're browsing, booking a stay, or listing a property. Plain language summaries are provided alongside the formal wording.",
+    "lastUpdated": "1 May 2026",
+    "sections": {
+      "acceptance": {
+        "label": "Acceptance of Terms",
+        "title": "Acceptance of Terms",
+        "body": "By accessing or using the JustSahel platform — website, mobile apps, and any related services — you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree, please do not use the platform.",
+        "bullets": [],
+        "outro": "We may update these Terms periodically. We'll notify you of material changes by email and update the 'Last updated' date at the top of this page."
+      },
+      "eligibility": {
+        "label": "Eligibility & Account",
+        "title": "Eligibility & Account",
+        "body": "To use JustSahel you must be at least 18 years old, capable of forming a legally binding contract, and provide accurate registration information.",
+        "bullets": [
+          "Keep your account credentials confidential — you are responsible for all activity under your account.",
+          "Notify us immediately at hello@justsahel.com of any unauthorised access.",
+          "We may suspend or terminate accounts that violate these Terms or our community standards.",
+          "One person, one account — duplicate accounts may be merged or removed."
+        ],
+        "outro": ""
+      },
+      "guests": {
+        "label": "Bookings (Guests)",
+        "title": "Bookings (Guests)",
+        "body": "When you book a property or event through JustSahel, you enter into a direct contract with the host or organiser. JustSahel acts as the platform facilitating the booking and payment.",
+        "bullets": [
+          "Booking requests are confirmed when the host accepts — until then, no charges are applied.",
+          "You agree to provide accurate guest information and check-in details.",
+          "House rules listed on the property page form part of your booking contract.",
+          "Damage to the property may result in deductions from your damage deposit or additional charges."
+        ],
+        "outro": "Bookings are personal — they cannot be transferred or resold without the host's written agreement."
+      },
+      "owners": {
+        "label": "Listings (Owners)",
+        "title": "Listings (Owners)",
+        "body": "When you list a property on JustSahel, you confirm that you have the legal right to rent it and that all information you provide is accurate.",
+        "bullets": [
+          "Submit a valid National ID and proof of ownership during onboarding.",
+          "Keep your calendar accurate — chronic last-minute cancellations may result in placement penalties.",
+          "Respond to booking requests within 24 hours during the active season.",
+          "Maintain the property to the standard shown in your photography and description.",
+          "Comply with all applicable laws, including tax registration and reporting."
+        ],
+        "outro": ""
+      },
+      "payments": {
+        "label": "Payments & Fees",
+        "title": "Payments & Fees",
+        "body": "Guest payments are processed by our payment partner Paymob. Owners receive payouts by bank transfer within 48 hours of guest check-in.",
+        "bullets": [
+          "Listing is free. JustSahel charges a 20% platform fee added to the owner's base price.",
+          "Management plan fees, if selected, are billed separately to the owner.",
+          "All prices are in Egyptian Pounds (EGP) unless stated otherwise.",
+          "You authorise JustSahel to charge your payment method for confirmed bookings and any deposit deductions."
+        ],
+        "outro": ""
+      },
+      "cancellations": {
+        "label": "Cancellations & Refunds",
+        "title": "Cancellations & Refunds",
+        "body": "Our standard cancellation policy applies unless a host has set custom terms on their listing.",
+        "bullets": [
+          "Free cancellation up to 14 days before check-in.",
+          "50% refund between 14 and 7 days before check-in.",
+          "No refund within 7 days, except where the JustSahel Promise applies.",
+          "If the host cancels, you receive a full refund and our concierge team will help you rebook."
+        ],
+        "outro": "Event tickets are refundable up to 7 days before the event date."
+      },
+      "prohibited": {
+        "label": "Prohibited Use",
+        "title": "Prohibited Use",
+        "body": "You agree not to use the platform to:",
+        "bullets": [
+          "Post false, misleading, or fraudulent listings or reviews.",
+          "Bypass JustSahel to transact directly with another user.",
+          "Harass, threaten, or discriminate against other users or our team.",
+          "Use the platform for any illegal activity.",
+          "Scrape, copy, or republish JustSahel content without our written permission."
+        ],
+        "outro": "Violations may result in account termination, removal of listings, and legal action where appropriate."
+      },
+      "content": {
+        "label": "Reviews & User Content",
+        "title": "Reviews & User Content",
+        "body": "You retain ownership of any reviews, photos, or other content you submit, but grant JustSahel a worldwide, royalty-free licence to use it for operating and promoting the platform.",
+        "bullets": [
+          "Reviews must reflect your genuine experience.",
+          "Photos must be of the property as it actually is — no stock imagery.",
+          "We may remove content that violates these Terms or community standards."
+        ],
+        "outro": ""
+      },
+      "liability": {
+        "label": "Liability & Disclaimers",
+        "title": "Liability & Disclaimers",
+        "body": "JustSahel is a marketplace. We do not own, operate, or control the properties listed, and we are not responsible for the conduct of guests or owners.",
+        "bullets": [
+          "The platform is provided 'as is' without warranties of any kind.",
+          "Our total liability is limited to the amount of fees you paid in the 12 months preceding the claim.",
+          "We are not liable for indirect, incidental, or consequential damages."
+        ],
+        "outro": "The JustSahel Promise applies as a separate, voluntary commitment beyond these baseline disclaimers."
+      },
+      "termination": {
+        "label": "Termination",
+        "title": "Termination",
+        "body": "Either party may terminate this agreement at any time. You can close your account by emailing hello@justsahel.com. We may suspend or terminate your access for violations of these Terms.",
+        "bullets": [],
+        "outro": "Provisions that by their nature should survive termination — including payment obligations, liability disclaimers, and dispute resolution — will continue to apply."
+      },
+      "law": {
+        "label": "Governing Law",
+        "title": "Governing Law & Disputes",
+        "body": "These Terms are governed by the laws of the Arab Republic of Egypt. Any dispute that cannot be resolved through good-faith discussion will be submitted to the competent courts of Cairo.",
+        "bullets": [],
+        "outro": "Before formal action, we encourage you to contact our team at legal@justsahel.com — we resolve the vast majority of disputes informally within a few business days."
+      },
+      "contact": {
+        "label": "Contact",
+        "title": "Contact",
+        "body": "For questions about these Terms, contact our legal team at legal@justsahel.com or by post at 16 Road 200, Maadi, Cairo, Egypt.",
+        "bullets": [],
+        "outro": "For general support, hello@justsahel.com is the fastest route."
+      }
+    }
+  },
+  "privacy": {
+    "eyebrow": "Privacy Policy",
+    "title1": "How we handle",
+    "titleEm": "your data.",
+    "intro": "This Privacy Policy describes what personal information we collect, how we use it, and the rights you have over it — in plain language wherever possible.",
+    "lastUpdated": "1 May 2026",
+    "sections": {
+      "intro": {
+        "label": "Introduction",
+        "title": "Introduction",
+        "body": "JustSahel ('we', 'us', 'our') is the operator of the JustSahel platform. We are committed to protecting your privacy and being transparent about the data we collect and how we use it.",
+        "bullets": [],
+        "outro": "If you have any questions about this policy or how we handle your data, please email privacy@justsahel.com."
+      },
+      "dataCollected": {
+        "label": "Data We Collect",
+        "title": "Data We Collect",
+        "body": "We collect the following categories of personal information:",
+        "bullets": [
+          "Account information — name, email, phone number, password (hashed), profile photo.",
+          "Verification documents — National ID and proof of ownership for hosts only.",
+          "Booking information — dates, guest count, payment method, special requests.",
+          "Payment data — handled by our payment processor Paymob; we never store full card numbers.",
+          "Usage data — pages visited, search queries, device type, approximate location based on IP.",
+          "Communications — messages exchanged between guests and hosts via our platform."
+        ],
+        "outro": ""
+      },
+      "howWeUse": {
+        "label": "How We Use Data",
+        "title": "How We Use Your Data",
+        "body": "We use personal data for the following purposes:",
+        "bullets": [
+          "Operating the platform — facilitating bookings, payments, and communications.",
+          "Verification — confirming the identity of hosts and the legitimacy of listings.",
+          "Customer support — responding to your questions and resolving issues.",
+          "Improving the platform — analysing usage patterns to make the product better.",
+          "Marketing — sending you relevant offers and updates (you can opt out anytime).",
+          "Legal compliance — meeting tax, anti-fraud, and other regulatory obligations."
+        ],
+        "outro": ""
+      },
+      "sharing": {
+        "label": "Sharing Your Data",
+        "title": "Sharing Your Data",
+        "body": "We share personal data only in the following circumstances:",
+        "bullets": [
+          "With hosts (for guests) and guests (for hosts) — to enable the booking.",
+          "With our payment processor (Paymob) to process payments and refunds.",
+          "With service providers who help us operate the platform, under strict confidentiality.",
+          "With authorities when required by law or to investigate fraud.",
+          "With your explicit consent in any other case."
+        ],
+        "outro": "We never sell your personal data to third parties for advertising."
+      },
+      "cookies": {
+        "label": "Cookies & Tracking",
+        "title": "Cookies & Tracking",
+        "body": "We use cookies and similar technologies to operate the site, remember your preferences, and understand how the platform is used. See our Cookie Policy for full details and to manage your preferences.",
+        "bullets": [],
+        "outro": ""
+      },
+      "retention": {
+        "label": "Data Retention",
+        "title": "Data Retention",
+        "body": "We retain your personal data only as long as needed to operate the platform and meet legal obligations.",
+        "bullets": [
+          "Account data — retained for as long as your account is active.",
+          "Booking records — retained for 7 years for tax and accounting purposes.",
+          "Verification documents — retained for as long as you are an active host, plus 2 years.",
+          "Marketing preferences — honoured immediately and retained until you change them."
+        ],
+        "outro": ""
+      },
+      "rights": {
+        "label": "Your Rights",
+        "title": "Your Rights",
+        "body": "You have the following rights over your personal data:",
+        "bullets": [
+          "Access — request a copy of the data we hold about you.",
+          "Correction — ask us to fix inaccurate or incomplete data.",
+          "Deletion — ask us to delete your account and data, subject to legal retention rules.",
+          "Restriction — ask us to limit how we use your data.",
+          "Portability — receive your data in a machine-readable format.",
+          "Objection — object to processing for marketing or other purposes."
+        ],
+        "outro": "To exercise any of these rights, email privacy@justsahel.com. We respond within 30 days."
+      },
+      "security": {
+        "label": "Security",
+        "title": "Security",
+        "body": "We take reasonable technical and organisational measures to protect your data — including encryption in transit, hashed passwords, restricted access to sensitive data, and regular security reviews.",
+        "bullets": [],
+        "outro": "No system is perfectly secure, so we also commit to notifying you and the relevant authorities promptly in the event of a data breach affecting your information."
+      },
+      "international": {
+        "label": "International Transfers",
+        "title": "International Transfers",
+        "body": "Our primary infrastructure is hosted in Europe. When we transfer your data outside Egypt, we ensure appropriate safeguards are in place — including standard contractual clauses approved by data protection authorities.",
+        "bullets": [],
+        "outro": ""
+      },
+      "children": {
+        "label": "Children",
+        "title": "Children",
+        "body": "JustSahel is not directed at children under 18. We do not knowingly collect data from anyone under 18. If you believe a minor has provided us with personal data, please contact privacy@justsahel.com so we can delete it.",
+        "bullets": [],
+        "outro": ""
+      },
+      "changes": {
+        "label": "Changes to this Policy",
+        "title": "Changes to this Policy",
+        "body": "We may update this Privacy Policy from time to time. We will notify you of material changes by email or in-platform notice, and update the 'Last updated' date at the top of this page.",
+        "bullets": [],
+        "outro": ""
+      },
+      "contact": {
+        "label": "Contact",
+        "title": "Contact",
+        "body": "For privacy-related questions or to exercise your rights, contact our data team at privacy@justsahel.com or by post at 16 Road 200, Maadi, Cairo, Egypt.",
+        "bullets": [],
+        "outro": ""
+      }
+    }
+  },
+  "cookies": {
+    "eyebrow": "Cookie Policy",
+    "title1": "How we use",
+    "titleEm": "cookies.",
+    "intro": "Cookies are small text files that websites store on your device. This policy explains which cookies JustSahel uses, why we use them, and how you can control them.",
+    "lastUpdated": "1 May 2026",
+    "savedToast": "Your cookie preferences have been saved.",
+    "required": "Required",
+    "saveChoices": "Save my choices",
+    "acceptAll": "Accept all",
+    "rejectOptional": "Reject optional",
+    "categories": {
+      "essential": {
+        "title": "Essential cookies",
+        "body": "Required for the site to function — sign-in, security, language preference, and your cart. Cannot be disabled."
+      },
+      "functional": {
+        "title": "Functional cookies",
+        "body": "Remember your preferences — search filters, recently viewed properties, and your saved listings."
+      },
+      "analytics": {
+        "title": "Analytics cookies",
+        "body": "Help us understand how the platform is used so we can improve it. We use aggregated data — never individual profiles."
+      },
+      "marketing": {
+        "title": "Marketing cookies",
+        "body": "Used to show you relevant offers on JustSahel and on partner sites. You can opt out without losing access to anything."
+      }
+    },
+    "sections": {
+      "what": {
+        "label": "What are cookies",
+        "title": "What are cookies?",
+        "body": "Cookies are small data files placed on your device when you visit a website. They allow the site to remember your actions and preferences — like language, sign-in status, and items in your cart — over a period of time, so you don't have to re-enter them each time you return.",
+        "bullets": [],
+        "outro": "We also use similar technologies such as local storage and pixels, which work in much the same way."
+      },
+      "types": {
+        "label": "Types we use",
+        "title": "Types of cookies we use",
+        "body": "We group cookies into four categories. You can review and adjust your preferences below — except for essential cookies, which are required for the site to function.",
+        "bullets": [
+          "Essential — sign-in, security, language, and cart.",
+          "Functional — remembered preferences and saved searches.",
+          "Analytics — anonymous platform usage statistics.",
+          "Marketing — relevant offers across JustSahel and partner sites."
+        ],
+        "outro": ""
+      },
+      "thirdParty": {
+        "label": "Third-party cookies",
+        "title": "Third-party cookies",
+        "body": "Some cookies are set by trusted third parties whose services appear on our pages:",
+        "bullets": [
+          "Paymob — for processing payments securely.",
+          "Google Maps — for displaying property locations and the coastline atlas.",
+          "Plausible Analytics — for privacy-respecting usage statistics (no individual tracking).",
+          "Meta and Google Ads — for marketing, only if you've consented to marketing cookies."
+        ],
+        "outro": "Each third party has its own privacy policy governing how it uses cookies it sets."
+      },
+      "control": {
+        "label": "How to control cookies",
+        "title": "How to control cookies",
+        "body": "You can control cookies in three ways:",
+        "bullets": [
+          "Use the preferences panel below to manage categories on JustSahel.",
+          "Adjust your browser settings to block cookies generally or by site.",
+          "Use private browsing mode, which clears cookies when the session ends."
+        ],
+        "outro": "Blocking essential cookies will prevent core features like signing in from working. Other categories can be safely disabled."
+      },
+      "preferences": {
+        "label": "Cookie preferences",
+        "title": "Your cookie preferences",
+        "body": "Choose which categories you accept. Your choices are saved on this device and applied immediately."
+      },
+      "updates": {
+        "label": "Updates to this policy",
+        "title": "Updates to this policy",
+        "body": "We may update this Cookie Policy from time to time to reflect changes in technology, regulation, or how we operate the platform. Material changes will be highlighted on this page, and we'll update the 'Last updated' date.",
+        "bullets": [],
+        "outro": ""
+      },
+      "contact": {
+        "label": "Contact",
+        "title": "Contact",
+        "body": "If you have questions about this Cookie Policy or how we use cookies, please email privacy@justsahel.com.",
+        "bullets": [],
+        "outro": ""
+      }
+    }
+  },
+  "ownerResources": {
+    "eyebrow": "Owner Resources",
+    "title1": "Everything you need to",
+    "titleEm": "host beautifully.",
+    "description": "Playbooks, templates, and tools from the JustSahel editorial team — the same resources our signature owners use to keep their stays full season after season.",
+    "onboardingEyebrow": "Getting started",
+    "onboardingTitle": "From listing to",
+    "onboardingTitleEm": "first booking.",
+    "onboardingSubtitle": "Most owners go from form to live listing in under a week — and host their first guest within ten days.",
+    "onboarding": {
+      "create": {
+        "title": "Submit your property",
+        "body": "Complete the four-step listing form with photos, capacity, and your preferred management plan."
+      },
+      "verify": {
+        "title": "Verification",
+        "body": "Our editorial team reviews your ID, ownership document, and photography within 48 hours."
+      },
+      "photograph": {
+        "title": "Editorial photoshoot",
+        "body": "For Managed properties, we send a photographer to capture the home in editorial light."
+      },
+      "go": {
+        "title": "Go live",
+        "body": "Your listing appears in the catalogue. Guest requests start arriving — usually within the first week."
+      }
+    },
+    "libraryEyebrow": "Resource library",
+    "libraryTitle": "Playbooks &",
+    "libraryTitleEm": "guides.",
+    "librarySubtitle": "Short, opinionated reads — written by our team, not generated. Updated each season.",
+    "types": {
+      "playbook": "Playbook",
+      "guide": "Guide",
+      "template": "Template",
+      "checklist": "Checklist"
+    },
+    "guides": {
+      "photoPlaybook": {
+        "title": "The Photography Playbook",
+        "body": "How to photograph your property the way our editors do — light, angles, props, and what never to shoot.",
+        "meta": "12 min read · Updated April 2026"
+      },
+      "pricingStrategy": {
+        "title": "Pricing for the Sahel season",
+        "body": "Weekday, weekend, peak, and Eid pricing — with sample rate cards from the Managed Collection.",
+        "meta": "8 min read · Updated May 2026"
+      },
+      "calendar": {
+        "title": "Calendar discipline",
+        "body": "How to keep your calendar clean, respond to requests on time, and protect your placement score.",
+        "meta": "6 min read · Updated March 2026"
+      },
+      "houseManual": {
+        "title": "The House Manual",
+        "body": "A bilingual template covering everything guests ask — WiFi, AC, pool heater, and check-out steps.",
+        "meta": "Editable template · 8 pages"
+      },
+      "messaging": {
+        "title": "Replying like a host",
+        "body": "How to write warm, fast, on-brand messages — with sample replies for the ten most common situations.",
+        "meta": "5 min read · Updated February 2026"
+      },
+      "maintenance": {
+        "title": "Pre-season maintenance",
+        "body": "A 30-point checklist for spring opening — pool, AC, garden, locks, linens, and the WiFi reboot.",
+        "meta": "Checklist · 30 items"
+      }
+    },
+    "read": "Read",
+    "templatesEyebrow": "Templates",
+    "templatesTitle": "Ready-to-use",
+    "templatesTitleEm": "templates.",
+    "templatesBody": "Drop these into your property — edit the bits that need editing, leave the rest. Each template is bilingual (EN/AR) and tested with real guests.",
+    "templates": {
+      "welcomeNote": {
+        "title": "Welcome note",
+        "body": "A bilingual greeting card that goes on the kitchen counter at check-in."
+      },
+      "houseRules": {
+        "title": "House rules",
+        "body": "Clear, friendly rules covering noise, pets, smoking, and pool use."
+      },
+      "directions": {
+        "title": "Directions sheet",
+        "body": "Step-by-step driving directions from Cairo, Alexandria, and the airport — with photos at each turn."
+      },
+      "checkOut": {
+        "title": "Check-out instructions",
+        "body": "Linens, AC, lights, lock — what to leave done and where to leave the keys."
+      }
+    },
+    "download": "Download",
+    "communityEyebrow": "The Owner Community",
+    "communityTitle": "You're not",
+    "communityTitleEm": "hosting alone.",
+    "communityBody": "A small, considered group of fellow JustSahel owners share tactics, swap referrals, and answer each other's questions — moderated by our concierge team.",
+    "community": {
+      "meetups": {
+        "title": "Seasonal meetups",
+        "body": "Quiet dinners in Cairo before season opens and on the Sahel mid-summer."
+      },
+      "newsletter": {
+        "title": "Owner-only newsletter",
+        "body": "Monthly notes on demand patterns, pricing changes, and platform updates."
+      },
+      "advisor": {
+        "title": "Dedicated advisor",
+        "body": "Managed owners get a single point of contact who knows their property end-to-end."
+      }
+    },
+    "ctaEyebrow": "Get started",
+    "ctaTitle": "Ready to",
+    "ctaTitleEm": "host with us?",
+    "ctaPrimary": "List a property",
+    "ctaSecondary": "Compare plans"
+  },
+  "managementPlans": {
+    "eyebrow": "Management Plans",
+    "title1": "Pick how much we",
+    "titleEm": "carry.",
+    "description": "Five plans, from fully self-managed to a full-season concierge. Change anytime between bookings — no commitment beyond what you choose now.",
+    "recommended": "Most chosen",
+    "plans": {
+      "none": {
+        "price": "Free",
+        "unit": "no monthly fee",
+        "savings": ""
+      },
+      "perBooking": {
+        "price": "10%",
+        "unit": "per booking",
+        "savings": ""
+      },
+      "oneMonth": {
+        "price": "25,000",
+        "unit": "EGP / month",
+        "savings": ""
+      },
+      "twoMonth": {
+        "price": "45,000",
+        "unit": "EGP / 2 months",
+        "savings": "Save 5,000 EGP"
+      },
+      "threeMonth": {
+        "price": "65,000",
+        "unit": "EGP / 3 months",
+        "savings": "Save 10,000 EGP"
+      }
+    },
+    "detailEyebrow": "What's included",
+    "choosePlan": "Choose this plan",
+    "tableEyebrow": "Compare",
+    "tableTitle": "Feature",
+    "tableTitleEm": "by feature.",
+    "feature": "Feature",
+    "features": {
+      "cleaning": "Professional cleaning",
+      "support": "24/7 guest support",
+      "maintenance": "Local maintenance call-out",
+      "marketing": "Marketing & featured badge",
+      "featured": "Placement in featured collections",
+      "revenue": "Revenue optimisation",
+      "steward": "Dedicated property steward",
+      "priority": "Priority featured placement",
+      "review": "Quarterly performance review",
+      "photoshoot": "Seasonal photoshoot refresh",
+      "concierge": "Pre-bundled concierge experiences"
+    },
+    "switchEyebrow": "Flexibility",
+    "switchTitle": "Change plans",
+    "switchTitleEm": "any time.",
+    "switchBody": "Most owners start on Per Booking, move to 1-Month Premium during peak weekends, and lock in a 3-Month Sanctuary plan once the season hits stride. There's no penalty for changing.",
+    "switch": {
+      "between": {
+        "title": "Switch between bookings",
+        "body": "Plan changes take effect from your next confirmed reservation — never mid-stay."
+      },
+      "trial": {
+        "title": "Try Per Booking first",
+        "body": "Most new owners start here. You only pay when you have an actual guest."
+      },
+      "cancel": {
+        "title": "Cancel anytime",
+        "body": "Monthly plans run for the period you've paid for. Pause or cancel before renewal — no questions."
+      }
+    },
+    "ctaTitle": "Ready to",
+    "ctaTitleEm": "host smarter?",
+    "ctaBody": "List your property and choose a plan in the same form. You can change your mind any time before the first booking.",
+    "ctaPrimary": "List a property",
+    "ctaSecondary": "See pricing"
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title1": "Transparent fees.",
+    "titleEm": "No surprises.",
+    "description": "Listing on JustSahel is free. We add a 20% platform fee on top of your base price — paid by the guest, not deducted from you. Here's exactly how it works.",
+    "fees": {
+      "listingFee": {
+        "title": "Listing fee",
+        "suffix": "EGP",
+        "body": "No setup charge, no monthly subscription, no fee to keep your listing live."
+      },
+      "markup": {
+        "title": "Platform fee",
+        "suffix": "%",
+        "body": "Added to your base price and shown to the guest. You receive the full base price you set."
+      },
+      "payout": {
+        "title": "Payout time",
+        "suffix": "",
+        "body": "Bank transfer within 48 hours of guest check-in, to the account on your owner profile."
+      }
+    },
+    "howEyebrow": "How it works",
+    "howTitle": "You set the price.",
+    "howTitleEm": "We add the rest.",
+    "howBody1": "You set the nightly price you want to receive. We add a 20% platform fee on top to cover concierge support, payment processing, marketing, and the JustSahel guarantee — that fee is visible to the guest, but never deducted from your payout.",
+    "howBody2": "If you choose a Management Plan, that monthly fee is separate and billed to you directly. The 20% platform fee on bookings remains the same.",
+    "sampleEyebrow": "Example",
+    "sampleTitle": "An 8,000 EGP / night villa",
+    "sample": {
+      "ownerBase": "Your base price",
+      "platform": "Platform fee (20%)",
+      "guestSees": "What the guest pays",
+      "ownerKeeps": "What you receive"
+    },
+    "calcEyebrow": "Earnings calculator",
+    "calcTitle": "Estimate your",
+    "calcTitleEm": "season.",
+    "calcSubtitle": "A rough projection based on your base price and how often you'd rent the property each month.",
+    "calc": {
+      "basePrice": "Base price per night",
+      "nights": "Nights rented",
+      "nightsPerMonth": "nights / month",
+      "summary": "Your projection",
+      "guestPerNight": "Guest sees per night",
+      "platformFee": "Platform fee per night",
+      "monthly": "Monthly earnings",
+      "season": "Season (6 months)",
+      "disclaimer": "Sahel season runs roughly April–September. Earnings vary with demand, weekday/weekend mix, and your chosen management plan."
+    },
+    "plansEyebrow": "Management plans",
+    "plansTitle": "Concierge cover,",
+    "plansTitleEm": "priced clearly.",
+    "plansBody": "Plan pricing is separate from the platform fee. Self-managed is free; Per Booking is 10% per stay; monthly plans start at 25,000 EGP. Full breakdown on the plans page.",
+    "plansCta": "Compare plans",
+    "faqEyebrow": "Pricing FAQ",
+    "faqTitle": "The questions we",
+    "faqTitleEm": "get most.",
+    "faq": {
+      "howPriced": {
+        "q": "Who sets the price guests see?",
+        "a": "You set the base price you want to receive. We display that price plus a 20% platform fee to the guest. Your payout is always the base price, in full."
+      },
+      "whenPaid": {
+        "q": "When do I get paid?",
+        "a": "Payouts are sent by bank transfer within 48 hours of the guest's check-in. We notify you by email when the transfer is initiated."
+      },
+      "platformFee": {
+        "q": "What does the 20% platform fee cover?",
+        "a": "Card processing, the 24/7 concierge desk, marketing across all channels, the JustSahel Promise, and editorial verification of every listing."
+      },
+      "taxes": {
+        "q": "Am I responsible for taxes?",
+        "a": "Yes — you're responsible for declaring rental income with the Egyptian Tax Authority. We provide annual earnings statements to make filing easier."
+      },
+      "cancellation": {
+        "q": "What if a booking is cancelled?",
+        "a": "If the guest cancels under our free-cancellation window, no fee is collected from anyone. If they cancel later, you receive the agreed portion of the booking and we waive our platform fee on the cancellation."
+      }
+    },
+    "ctaTitle": "Start earning",
+    "ctaTitleEm": "this season.",
+    "ctaBody": "Submit your property today — verification takes 48 hours and your first booking usually arrives within a week.",
+    "ctaPrimary": "List your property"
+  },
+  "rentersGuide": {
+    "eyebrow": "Renters Guide",
+    "title1": "Everything you need to",
+    "titleEm": "book with confidence.",
+    "description": "From choosing the right compound to checking in at the door — a short guide to renting on the JustSahel platform.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Four quiet",
+    "stepsTitleEm": "steps.",
+    "stepsSubtitle": "Most stays are confirmed within a few hours of your request — sometimes minutes during the season.",
+    "steps": {
+      "browse": {
+        "title": "Browse the collection",
+        "body": "Filter by compound, type, dates, and capacity. Every listing has been visited by our editorial team."
+      },
+      "request": {
+        "title": "Request your dates",
+        "body": "Pick check-in and check-out. The host reviews your request and confirms within a few hours."
+      },
+      "pay": {
+        "title": "Pay securely",
+        "body": "Once confirmed, pay by card, Fawry, Vodafone Cash, Orange Cash, or cash on arrival."
+      },
+      "arrive": {
+        "title": "Arrive & unwind",
+        "body": "Detailed directions, house manual, and concierge contact arrive 24 hours before your stay."
+      }
+    },
+    "includedEyebrow": "What's included",
+    "includedTitle": "Every stay,",
+    "includedTitleEm": "considered.",
+    "includedBody": "We don't believe in surprise fees or missing amenities. The basics are looked after on every single booking — so you can focus on the morning swim, not the WiFi password.",
+    "included": {
+      "concierge": {
+        "title": "24/7 Concierge",
+        "body": "A real person on the other end of a message, day or night, during your stay."
+      },
+      "cleaning": {
+        "title": "Professional cleaning",
+        "body": "Property is cleaned before your arrival and deep-cleaned between stays."
+      },
+      "linens": {
+        "title": "Fresh linens & towels",
+        "body": "Hotel-grade bedding, beach towels, and bath linens — no need to pack heavy."
+      },
+      "wifi": {
+        "title": "High-speed Wi-Fi",
+        "body": "Reliable fibre at every managed property. Speed and password in the welcome note."
+      },
+      "support": {
+        "title": "Guest support line",
+        "body": "Direct line to the concierge if anything needs solving during the stay."
+      },
+      "checkin": {
+        "title": "Smooth check-in",
+        "body": "Self check-in instructions or a host meet — your choice, sent the day before."
+      }
+    },
+    "tipsEyebrow": "Insider tips",
+    "tipsTitle": "Notes from",
+    "tipsTitleEm": "the coast.",
+    "tips": {
+      "dates": {
+        "title": "Book early for August",
+        "body": "Mid-August is peak season. The signature estates go four to six weeks ahead."
+      },
+      "compound": {
+        "title": "Pick your vibe",
+        "body": "Hacienda for social. Marassi for nightlife. Almaza Bay for quiet swims. Telal for families."
+      },
+      "earlyCheckin": {
+        "title": "Ask about early check-in",
+        "body": "We can usually arrange a 1pm check-in for free if the property is empty the night before."
+      },
+      "transport": {
+        "title": "Drive or hire a car",
+        "body": "Sahel is spread across 100km of coast. A car makes everything easier — we can arrange one."
+      },
+      "weather": {
+        "title": "September is the secret",
+        "body": "Water is warmest in late August and early September. Crowds thin after the 25th."
+      },
+      "currency": {
+        "title": "Pay in EGP",
+        "body": "All prices are in Egyptian Pounds. Card payments work fine; cash is welcome too."
+      }
+    },
+    "faqEyebrow": "Common questions",
+    "faqTitle": "Before you",
+    "faqTitleEm": "book.",
+    "faq": {
+      "whenToBook": {
+        "q": "When should I book my stay?",
+        "a": "For July and August weekends, we recommend booking 4–6 weeks ahead. Weekdays and shoulder season (May, June, September) often have availability up to a few days before."
+      },
+      "whatIfReject": {
+        "q": "What happens if the host rejects my request?",
+        "a": "You won't be charged. We'll send a note with the host's reason — usually a calendar conflict — and recommend three similar properties for the same dates."
+      },
+      "groups": {
+        "q": "Can I book for a large group?",
+        "a": "Yes. Each listing shows the maximum guest count. For groups over 12, message the concierge first — we'll match you to a property comfortably equipped for the party size."
+      },
+      "petPolicy": {
+        "q": "Are pets allowed?",
+        "a": "It depends on the host. Look for the 'Pet friendly' badge on the listing, or ask the concierge — many owners welcome well-behaved pets with notice."
+      },
+      "smoking": {
+        "q": "What's the smoking policy?",
+        "a": "Smoking is not allowed indoors at any JustSahel property. Most have designated outdoor areas — terraces, gardens, or balconies."
+      }
+    },
+    "ctaEyebrow": "Ready when you are",
+    "ctaTitle": "Find your",
+    "ctaTitleEm": "sanctuary.",
+    "ctaPrimary": "Browse stays",
+    "ctaSecondary": "Visit Help Center"
+  },
+  "safety": {
+    "eyebrow": "Safety & Trust",
+    "title1": "Booked with care,",
+    "titleEm": "covered end-to-end.",
+    "description": "Every property, payment, and conversation on JustSahel goes through the same verification and protection standards. Here's what stands behind every stay.",
+    "badges": {
+      "verified": "Verified owners",
+      "securePay": "Secure payments",
+      "protected": "Stay protected"
+    },
+    "pillarsEyebrow": "How we protect you",
+    "pillarsTitle": "Six layers of",
+    "pillarsTitleEm": "quiet trust.",
+    "pillarsSubtitle": "We've designed the platform so that the safe path is the easy path — for guests and owners alike.",
+    "pillars": {
+      "verifiedOwners": {
+        "title": "Verified owners",
+        "body": "Every host submits a National ID and proof of ownership. We hand-check both before any listing goes live."
+      },
+      "vettedListings": {
+        "title": "Vetted listings",
+        "body": "Each property is reviewed by our editorial team. We visit signature estates in person before publishing."
+      },
+      "securePayments": {
+        "title": "Secure payments",
+        "body": "Card transactions are processed by Paymob with full PCI-DSS compliance. We never store card numbers."
+      },
+      "concierge": {
+        "title": "24/7 concierge",
+        "body": "A real human answers messages day or night during your stay — most replies arrive within minutes."
+      },
+      "deposits": {
+        "title": "Damage deposits",
+        "body": "Held securely and refunded automatically within 7 days of check-out unless there's a documented claim."
+      },
+      "support": {
+        "title": "Dispute resolution",
+        "body": "If something doesn't match the listing, we mediate between guest and host — and refund or rebook if needed."
+      }
+    },
+    "promiseEyebrow": "The JustSahel Promise",
+    "promiseTitle": "If your stay doesn't",
+    "promiseTitleEm": "feel right, we'll fix it.",
+    "promiseBody": "If a property doesn't match how it was listed — major cleanliness issues, missing amenities, or access problems — message the concierge within 24 hours of check-in and we'll move you, refund you, or both.",
+    "promise": {
+      "rebooking": {
+        "title": "Free rebooking",
+        "body": "We'll move you to a comparable property at no extra cost."
+      },
+      "refund": {
+        "title": "Refund within 7 days",
+        "body": "If we can't rebook, you get a full refund within 7 days."
+      },
+      "support24": {
+        "title": "Concierge on call",
+        "body": "Day or night, a real person picks up during your stay."
+      }
+    },
+    "guestTipsEyebrow": "For guests",
+    "guestTipsTitle": "Small habits, safer stays.",
+    "guestTips": {
+      "read": "Read the listing carefully — house rules, capacity, and amenities are all listed.",
+      "communicate": "Keep all conversation on the platform. We can only help with what we can see.",
+      "platform": "Pay only through JustSahel. We never ask for bank transfers outside the platform.",
+      "house": "Respect house rules. Owners are more flexible with guests who treat their home well.",
+      "report": "Report anything off to the concierge within 24 hours. The sooner, the easier to resolve."
+    },
+    "ownerTipsEyebrow": "For owners",
+    "ownerTipsTitle": "Protect your property.",
+    "ownerTips": {
+      "respond": "Respond to booking requests within 24 hours — quick replies improve your placement.",
+      "describe": "Describe quirks honestly. Guests forgive surprises that were disclosed in advance.",
+      "lock": "Install a smart lock or use a key safe — fewer handoffs mean fewer issues.",
+      "deposit": "Set a reasonable damage deposit. We collect and release it automatically.",
+      "insurance": "Keep your property insurance current. JustSahel coverage is in addition to, not instead of, yours."
+    },
+    "reportEyebrow": "Report a concern",
+    "reportTitle": "See something,",
+    "reportTitleEm": "say something.",
+    "reportBody": "If you encounter a suspicious listing, a host or guest behaving inappropriately, or anything that doesn't feel right — let our trust team know. We respond to every report.",
+    "reportContact": "Contact our team"
+  },
+  "help": {
+    "eyebrow": "Help Center",
+    "title1": "How can we",
+    "titleEm": "help?",
+    "description": "Search our help library or browse by topic. Most questions have answers below — and if not, our team is one click away.",
+    "searchPlaceholder": "Search for an answer…",
+    "clear": "Clear",
+    "resultsLabel_one": "{{count}} result",
+    "resultsLabel_other": "{{count}} results",
+    "categories": {
+      "bookings": {
+        "title": "Bookings",
+        "subtitle": "Stays, reservations, dates"
+      },
+      "payments": {
+        "title": "Payments",
+        "subtitle": "Cards, refunds, receipts"
+      },
+      "account": {
+        "title": "Account",
+        "subtitle": "Sign in, password, profile"
+      },
+      "events": {
+        "title": "Event Tickets",
+        "subtitle": "Buying & managing tickets"
+      },
+      "owners": {
+        "title": "For Owners",
+        "subtitle": "Listing & management"
+      }
+    },
+    "faqs": {
+      "bookings": {
+        "howToBook": {
+          "q": "How do I book a stay?",
+          "a": "Pick your dates and guest count on a property page, request the booking, and the host confirms within a few hours. You'll get an email and an entry in My Bookings."
+        },
+        "modify": {
+          "q": "Can I modify my dates after booking?",
+          "a": "Yes, as long as it's at least 7 days before check-in and the new dates are available. Open the booking in My Bookings and message the host to request a change."
+        },
+        "cancel": {
+          "q": "What's the cancellation policy?",
+          "a": "Free cancellation up to 14 days before check-in. From 14 to 7 days, 50% refund. Within 7 days, no refund except in JustSahel Promise cases."
+        },
+        "specialRequest": {
+          "q": "How do I add a special request?",
+          "a": "Use the Special Requests field on the booking form, or message the host directly after booking — early check-in, dietary needs, anniversaries, anything goes."
+        },
+        "checkInTime": {
+          "q": "What time is check-in and check-out?",
+          "a": "Standard check-in is 3pm, check-out 11am. Some hosts allow earlier check-in or later check-out — ask via the booking message thread."
+        }
+      },
+      "payments": {
+        "methods": {
+          "q": "What payment methods do you accept?",
+          "a": "Credit and debit cards (Visa, Mastercard), Fawry, Vodafone Cash, Orange Cash, and cash on arrival for selected properties."
+        },
+        "refund": {
+          "q": "How long do refunds take?",
+          "a": "Card refunds take 5–10 business days to appear on your statement. Wallet refunds (Vodafone, Orange) are usually instant."
+        },
+        "currency": {
+          "q": "What currency are prices in?",
+          "a": "All prices are in Egyptian Pounds (EGP). If you pay with a foreign card, your bank applies the conversion rate."
+        },
+        "promo": {
+          "q": "How do promo codes work?",
+          "a": "Enter your code on the booking form before submitting. Discounts apply to the subtotal — not to taxes or the booking fee."
+        },
+        "receipt": {
+          "q": "Where can I find my receipt?",
+          "a": "Open the booking in My Bookings and tap 'View receipt'. You can also download a PDF copy for company expense reports."
+        }
+      },
+      "account": {
+        "resetPassword": {
+          "q": "How do I reset my password?",
+          "a": "Go to Sign In and tap 'Forgot password?'. We'll send a secure link that expires in 30 minutes."
+        },
+        "changeEmail": {
+          "q": "How do I change my email?",
+          "a": "Open your Profile, edit the email field, and save. You'll receive a verification link at the new address."
+        },
+        "deleteAccount": {
+          "q": "Can I delete my account?",
+          "a": "Yes. Email hello@justsahel.com from the address on your account and we'll process the deletion within 7 days, in line with our Privacy Policy."
+        },
+        "twoFactor": {
+          "q": "Do you support two-factor authentication?",
+          "a": "Two-factor authentication via SMS is rolling out in 2026. Account changes already require email verification today."
+        }
+      },
+      "events": {
+        "buyTickets": {
+          "q": "How do I buy event tickets?",
+          "a": "Open the event page, pick your ticket count and payment method, then complete the booking. Tickets arrive by email and live in My Bookings."
+        },
+        "ticketRefund": {
+          "q": "Can I refund event tickets?",
+          "a": "Tickets are refundable up to 7 days before the event. Within 7 days, they're non-refundable but transferable — see below."
+        },
+        "soldOut": {
+          "q": "What if an event is sold out?",
+          "a": "Join the waitlist on the event page. We notify you within minutes if a ticket frees up, and offer it on a first-come basis."
+        },
+        "transfer": {
+          "q": "Can I transfer tickets to someone else?",
+          "a": "Yes. Reply to the confirmation email with the new guest's name and email at least 24 hours before the event."
+        }
+      },
+      "owners": {
+        "listProperty": {
+          "q": "How do I list my property?",
+          "a": "Create an owner account, then complete the four-step listing form. Our editorial team reviews submissions within 48 hours."
+        },
+        "managementPlans": {
+          "q": "What's the difference between management plans?",
+          "a": "Self-managed means you handle everything; Per Booking adds cleaning and support per stay; monthly plans add marketing, optimisation, and a dedicated steward."
+        },
+        "calendar": {
+          "q": "How do I block dates on my calendar?",
+          "a": "Open the Calendar tab in your owner dashboard, click and drag to select a date range, then add an optional reason."
+        },
+        "payouts": {
+          "q": "When do I get paid?",
+          "a": "Payouts happen within 48 hours of guest check-in, by bank transfer to your registered account."
+        }
+      }
+    },
+    "empty": {
+      "title": "No matching answers.",
+      "body": "Try a different search term, or browse the categories above. If you can't find what you need, reach out to our team."
+    },
+    "stillStuckTitle": "Still need a",
+    "stillStuckTitleEm": "human?",
+    "stillStuckBody": "Our concierge team replies within four hours during Sahel season. Pick the channel that suits you.",
+    "contactCta": "Contact concierge"
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title1": "We curate the",
+    "titleEm": "Sahel.",
+    "description": "JustSahel is Egypt's most curated North Coast marketplace — a private collection of hand-picked estates, verified owners, and a concierge team that knows every cove from Sidi Abdel Rahman to Marsa Matruh.",
+    "storyEyebrow": "How it started",
+    "storyTitle": "A quieter way to",
+    "storyTitleEm": "summer on the coast.",
+    "story1": "JustSahel was born from a simple frustration — finding a beautiful, trustworthy place to stay on the North Coast meant trading endless WhatsApp threads, hidden fees, and last-minute surprises. We thought it could be slower, gentler, and a great deal more elegant.",
+    "story2": "We started with twelve villas across Hacienda, Marassi, and Almaza Bay. Today the collection spans every compound that matters — and every listing is hand-verified by our editorial team before it ever appears on the site.",
+    "story3": "We're not the biggest. That's intentional. We measure ourselves by the quality of mornings our guests wake up to, the trust our owners place in us, and the small details that make a stay feel considered.",
+    "atlasEyebrow": "The Atlas",
+    "atlasLine": "Egypt's North Coast — pinned, vetted, and quietly stewarded.",
+    "stats": {
+      "estatesLabel": "Curated stays",
+      "estatesValue": "320+",
+      "compoundsLabel": "Compounds",
+      "compoundsValue": "18",
+      "membersLabel": "Members",
+      "membersValue": "9,400",
+      "conciergeLabel": "Concierge",
+      "conciergeValue": "24/7"
+    },
+    "valuesEyebrow": "Our principles",
+    "valuesTitle": "What we",
+    "valuesTitleEm": "believe in.",
+    "valuesSubtitle": "Six quiet commitments that shape every listing, every stay, and every conversation with a guest or owner.",
+    "values": {
+      "curation": {
+        "title": "Hand-picked, always",
+        "body": "Every estate is visited and photographed by our team before it joins the collection. No mass uploads, no AI photography."
+      },
+      "stewardship": {
+        "title": "Verified ownership",
+        "body": "Title deeds, IDs, and concierge briefings are reviewed before any property goes live. Guests can trust who they're booking with."
+      },
+      "place": {
+        "title": "Of the coast",
+        "body": "Our team lives on the Sahel from April to October. We know which cove has the calm water and which compound throws the loudest parties."
+      },
+      "craft": {
+        "title": "A considered platform",
+        "body": "Slower interfaces, more typography, fewer pop-ups. The site itself is a small love letter to the coast it represents."
+      },
+      "trust": {
+        "title": "Fair to both sides",
+        "body": "Transparent fees for owners, clear pricing for guests, and a 24/7 concierge that picks up when something needs solving."
+      },
+      "sustainability": {
+        "title": "A lighter footprint",
+        "body": "We partner with stewardship programmes along the dune system and donate a share of every Sahel Conservation Levy back to coastal restoration."
+      }
+    },
+    "timelineEyebrow": "Milestones",
+    "timelineTitle": "How we got",
+    "timelineTitleEm": "here.",
+    "timeline": {
+      "2023": {
+        "title": "First twelve sanctuaries",
+        "body": "Quiet launch with founding owners across Hacienda, Marassi, and Almaza Bay."
+      },
+      "2024": {
+        "title": "The Inner Circle",
+        "body": "Membership opens. Concierge desk goes 24/7 across the season."
+      },
+      "2025": {
+        "title": "The Managed Collection",
+        "body": "JustSahel begins to manage signature estates end-to-end on behalf of owners."
+      },
+      "2026": {
+        "title": "Beyond the dune",
+        "body": "Expansion to Ras El Hekma, Telal, and Marsa Matruh — the full North Coast atlas."
+      }
+    },
+    "ctaEyebrow": "Step inside",
+    "ctaTitle": "Stay with us,",
+    "ctaTitleEm": "softly.",
+    "ctaPrimary": "Browse the collection",
+    "ctaSecondary": "Talk to concierge"
+  },
+  "press": {
+    "eyebrow": "Press & Media",
+    "title1": "Coverage from the",
+    "titleEm": "coastline.",
+    "description": "Press releases, brand assets, and quiet recognition from publications who write about the way Egypt's North Coast is changing.",
+    "quote": {
+      "body": "JustSahel doesn't shout. It curates. The platform feels less like a marketplace and more like an editor with very good taste — and the result is the calmest way to plan a Sahel summer.",
+      "author": "Salma Wahby",
+      "outlet": "Vogue Arabia · Travel Edit, May 2026"
+    },
+    "featuredEyebrow": "In the press",
+    "featuredTitle": "Selected",
+    "featuredTitleEm": "coverage.",
+    "features": {
+      "vogue": {
+        "outlet": "Vogue Arabia",
+        "date": "May 2026",
+        "title": "The new way to summer on the North Coast",
+        "dek": "Inside the platform redefining how Egypt's most curated coastline gets booked."
+      },
+      "monocle": {
+        "outlet": "Monocle",
+        "date": "Mar 2026",
+        "title": "Egypt's quiet luxury moment",
+        "dek": "How JustSahel is bringing editorial standards to the country's holiday rental market."
+      },
+      "egyptToday": {
+        "outlet": "Egypt Today",
+        "date": "Jan 2026",
+        "title": "Meet the team behind the Sahel's most exclusive list",
+        "dek": "A profile of the editorial desk that vets every property on the platform."
+      },
+      "marieClaire": {
+        "outlet": "Marie Claire",
+        "date": "Nov 2025",
+        "title": "The 12 most beautiful stays on the North Coast",
+        "dek": "Marie Claire's annual edit features six properties from the JustSahel Managed Collection."
+      }
+    },
+    "readArticle": "Read article",
+    "kitEyebrow": "Press kit",
+    "kitTitle": "Brand assets,",
+    "kitTitleEm": "ready to use.",
+    "kitDescription": "Logos, brand guidelines, founder portraits, and high-resolution photography — everything you need to write or design about JustSahel.",
+    "kits": {
+      "brand": {
+        "title": "Brand guidelines",
+        "meta": "PDF · 4.2 MB"
+      },
+      "logo": {
+        "title": "Logo pack",
+        "meta": "ZIP · SVG / PNG · 1.1 MB"
+      },
+      "media": {
+        "title": "Photography",
+        "meta": "ZIP · 24 images · 86 MB"
+      }
+    },
+    "download": "Download",
+    "contactEyebrow": "Media inquiries",
+    "contactTitle": "Talk to our",
+    "contactTitleEm": "press desk.",
+    "contactBody": "Our press team responds within one business day. For interviews, asset requests, and embargoed announcements, email us directly.",
+    "contactLabel": "Press inquiries",
+    "contactEmail": "press@justsahel.com"
+  },
+  "careers": {
+    "eyebrow": "Join the team",
+    "title1": "Build the",
+    "titleEm": "North Coast.",
+    "description": "We're a small, considered team building the most curated marketplace in the region. If the coast lives in you, we'd love to talk.",
+    "manifestoEyebrow": "Why JustSahel",
+    "manifestoTitle": "We're not a startup.",
+    "manifestoTitleEm": "We're a studio.",
+    "manifesto1": "We move slowly. We rewrite copy until it sings. We argue about typography. We answer guest messages on a Sunday because someone's check-in is tomorrow. We don't chase scale — we chase craft.",
+    "manifesto2": "Our team is split between Cairo HQ and a seasonal house on the Sahel. We pay above market, we ship considered work, and we believe holidays are sacred — including our own.",
+    "perks": {
+      "wellness": {
+        "title": "Full health cover",
+        "body": "Private medical insurance for you and your family, including mental health and seasonal allergies."
+      },
+      "learning": {
+        "title": "Annual craft budget",
+        "body": "Books, courses, conferences — anything that makes you sharper at what you do."
+      },
+      "remote": {
+        "title": "A Sahel desk",
+        "body": "Spend two weeks each summer working from our team house on the coast. The Wi-Fi is good. The mornings are better."
+      },
+      "culture": {
+        "title": "Long lunches",
+        "body": "We close the office every Friday at 2pm. We protect deep work mornings. We don't believe in performative late nights."
+      }
+    },
+    "rolesEyebrow": "Open roles",
+    "rolesTitle": "Where you might",
+    "rolesTitleEm": "fit in.",
+    "rolesSubtitle": "We hire slowly and with intention. If nothing here fits, send a spontaneous note — we keep a quiet shortlist for next season.",
+    "depts": {
+      "ops": "Operations",
+      "engineering": "Engineering",
+      "design": "Design",
+      "editorial": "Editorial",
+      "growth": "Growth"
+    },
+    "roles": {
+      "concierge": {
+        "title": "Concierge Lead",
+        "location": "Sahel (seasonal) · Cairo",
+        "type": "Full-time",
+        "summary": "Run the 24/7 concierge desk through the Sahel summer. You'll lead a team of three and own guest happiness end-to-end."
+      },
+      "stays": {
+        "title": "Stays Editor",
+        "location": "Cairo",
+        "type": "Full-time",
+        "summary": "Visit, photograph, and write the introduction for every new property. The voice of the catalogue is yours to shape."
+      },
+      "frontend": {
+        "title": "Senior Frontend Engineer",
+        "location": "Cairo · Remote (GMT±3)",
+        "type": "Full-time",
+        "summary": "React + TypeScript. You'll own the guest-facing surface and care deeply about typography, motion, and detail."
+      },
+      "designer": {
+        "title": "Product Designer",
+        "location": "Cairo · Remote",
+        "type": "Full-time",
+        "summary": "Design the next chapter of the platform — from booking flows to the owner dashboard. Portfolio over CV."
+      },
+      "writer": {
+        "title": "Bilingual Copywriter",
+        "location": "Cairo",
+        "type": "Contract",
+        "summary": "Write in Arabic and English with equal care. You'll own marketing copy, newsletter, and the editorial voice of the site."
+      },
+      "growth": {
+        "title": "Growth Marketer",
+        "location": "Cairo",
+        "type": "Full-time",
+        "summary": "Own paid social, email, and partnerships. Comfortable saying no to channels that don't fit the brand."
+      }
+    },
+    "apply": "Apply",
+    "applyEmail": "careers@justsahel.com",
+    "openTitle": "Don't see your",
+    "openTitleEm": "role here?",
+    "openBody": "Send us a note anyway. If you can articulate why you'd be a great fit, we'll find time for a conversation.",
+    "openCta": "Send a spontaneous note"
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title1": "We answer",
+    "titleEm": "every message.",
+    "description": "Whether you're planning a stay, listing a property, or just curious — pick the channel that suits you. Our concierge desk replies within four hours during Sahel season.",
+    "channels": {
+      "email": {
+        "title": "Email",
+        "help": "For bookings, support, and anything else.",
+        "value": "hello@justsahel.com"
+      },
+      "phone": {
+        "title": "Phone",
+        "help": "Concierge desk · 9am–11pm EET, daily.",
+        "value": "+20 100 240 0000"
+      },
+      "office": {
+        "title": "Cairo HQ",
+        "address": "16 Road 200, Maadi · Cairo, Egypt",
+        "hours": "Mon–Fri · 10am–6pm"
+      }
+    },
+    "formEyebrow": "Send a message",
+    "formTitle": "Tell us what",
+    "formTitleEm": "you need.",
+    "topics": {
+      "bookings": "Bookings",
+      "owners": "List a property",
+      "press": "Press",
+      "careers": "Careers",
+      "other": "Other"
+    },
+    "form": {
+      "topic": "Topic",
+      "name": "Your name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send message",
+      "submitting": "Sending…"
+    },
+    "placeholders": {
+      "name": "Full name",
+      "email": "you@example.com",
+      "subject": "How can we help?",
+      "message": "A few details about what you need…"
+    },
+    "success": {
+      "title": "Message sent.",
+      "body": "Thank you — our team will get back to you within one business day. Most replies arrive much sooner.",
+      "again": "Send another message"
+    },
+    "toast": {
+      "success": "Message sent. We'll be in touch shortly."
+    },
+    "fastEyebrow": "Fastest way to reach us",
+    "fastTitle": "WhatsApp the concierge.",
+    "fastBody": "Need help right now? Our concierge team answers WhatsApp messages within minutes during Sahel season.",
+    "fastCta": "Message on WhatsApp",
+    "whatsappNumber": "201002400000",
+    "socialEyebrow": "Follow us",
+    "socialTitle": "On the social side.",
+    "socialBody": "Quiet posts, seasonal photography, and small notes from the coast."
+  },
+  "compoundsData": {
+    "haciendaWhite": {
+      "name": "Hacienda White",
+      "description": "An icon of luxury and social vibrance, Hacienda White defines the premium Sahel experience with unmatched amenities."
+    },
+    "almazaBay": {
+      "name": "Almaza Bay",
+      "description": "Crystalline waters and serene privacy. Almaza Bay is the preferred sanctuary for those seeking refined tranquility."
+    },
+    "marassi": {
+      "name": "Marassi",
+      "description": "The beating heart of the North Coast, Marassi offers a world-class marina and vibrant nightlife within its gated walls."
+    }
+  },
+  "newsletter": {
+    "success": "Subscribed — check your inbox for a welcome note.",
+    "error": "Could not subscribe. Please try again.",
+    "submitting": "Subscribing…"
+  },
+  "errors": {
+    "ACCOUNT_DELETE_BLOCKED": "Your account can't be deleted while it has a balance, a pending withdrawal, active bookings or upcoming tickets.",
+    "REVIEW_NOT_ELIGIBLE": "You can only review a stay you have booked and paid for.",
+    "PAYMENT_WINDOW_EXPIRED": "The payment window for this booking has expired.",
+    "EVENT_HAS_BOOKINGS": "This event has ticket bookings and can't be deleted.",
+    "TICKET_LIMIT_REACHED": "You've reached the ticket limit for this event. Complete your open checkout or wait for it to expire.",
+    "BOOKING_REQUIRED": "You can message this host once you have a confirmed booking on this property.",
+    "VERIFICATION_DOCS_REQUIRED": "This listing needs both a national ID and an ownership document before it can be approved.",
+    "OWNER_NOT_ELIGIBLE": "This account is no longer an owner.",
+    "VALIDATION_ERROR": "Please check the highlighted fields and try again.",
+    "EMAIL_EXISTS": "That email address is already registered.",
+    "USER_NOT_FOUND": "No account found for that email address.",
+    "INVALID_CREDENTIALS": "Invalid email or password. Please try again.",
+    "EMAIL_NOT_VERIFIED": "Please verify your email address first.",
+    "ACCOUNT_DEACTIVATED": "This account has been deactivated. Contact support.",
+    "INVALID_OTP": "That code is not correct.",
+    "OTP_EXPIRED": "That code has expired. Request a new one.",
+    "WRONG_PASSWORD": "Your current password is incorrect.",
+    "NOT_FOUND": "We could not find what you were looking for.",
+    "FORBIDDEN": "You do not have access to this.",
+    "UNAUTHORIZED": "Please sign in to continue.",
+    "DATES_UNAVAILABLE": "Those dates are no longer available.",
+    "DUPLICATE_BOOKING_REQUEST": "You already have a booking request for these dates on this property. Check My Bookings.",
+    "BOOKING_REQUEST_LIMIT": "You have too many booking requests waiting for an answer. Wait for the hosts to reply, cancel one, or try again later.",
+    "BOOKING_NOT_FOUND": "That booking could not be found.",
+    "INVALID_STATUS_TRANSITION": "That change is not allowed for this booking.",
+    "PROPERTY_NOT_FOUND": "That listing could not be found.",
+    "EVENT_NOT_FOUND": "That event could not be found.",
+    "EVENT_STARTED": "This event has already started.",
+    "SOLD_OUT": "This event is sold out.",
+    "ALREADY_REVIEWED": "You have already reviewed this property.",
+    "INSUFFICIENT_BALANCE": "Your balance is not high enough for that amount.",
+    "WITHDRAWAL_NOT_PENDING": "That withdrawal has already been decided.",
+    "BAD_REQUEST": "That request could not be processed.",
+    "INVALID_ID": "That link or reference is not valid.",
+    "INVALID_JSON": "That request could not be processed.",
+    "PAYLOAD_TOO_LARGE": "That request is too large.",
+    "TOKEN_EXPIRED": "Your session has expired. Please sign in again.",
+    "TOKEN_INVALID": "Please sign in again.",
+    "ROUTE_NOT_FOUND": "We could not find what you were looking for.",
+    "CONFLICT": "That change conflicts with the current state. Refresh and try again.",
+    "DUPLICATE_KEY": "That already exists.",
+    "RATE_LIMITED": "Too many attempts. Please wait a few minutes and try again.",
+    "CORS_NOT_ALLOWED": "This site is not allowed to make that request.",
+    "INTERNAL_ERROR": "Something went wrong on our side. Please try again.",
+    "SERVICE_UNAVAILABLE": "This service is temporarily unavailable. Please try again later.",
+    "FILE_TOO_LARGE": "That file is too large (10 MB max).",
+    "FILE_TYPE_NOT_ALLOWED": "That file type is not supported.",
+    "TOO_MANY_FILES": "Too many files were attached.",
+    "UNEXPECTED_FILE": "A file was attached to the wrong field.",
+    "UPLOAD_ERROR": "The upload failed. Please try again.",
+    "EMAIL_ALREADY_VERIFIED": "This email address is already verified. You can sign in.",
+    "PROPERTY_UNAVAILABLE": "This listing is not available for booking right now.",
+    "DOCUMENT_NOT_FOUND": "That document has not been uploaded.",
+    "WITHDRAWAL_NOT_FOUND": "That withdrawal could not be found.",
+    "PAYMENT_PROVIDER_ERROR": "The payment could not be started. Please try again.",
+    "PAYMENT_NOT_CONFIGURED": "Online payment is not available right now.",
+    "CONVERSATION_NOT_FOUND": "That conversation could not be found.",
+    "CANNOT_MESSAGE_SELF": "This is your own listing — there is no one to message here.",
+    "LISTING_LIMIT_REACHED": "You have reached the listing limit for now (3 awaiting review, 5 new listings per day). Please wait for a review or try again tomorrow.",
+    "rules": {
+      "any": {
+        "unknown": "is not allowed here",
+        "required": "is required",
+        "only": "does not match"
+      },
+      "string": {
+        "empty": "is required",
+        "email": "must be a valid email address",
+        "min": "is too short",
+        "max": "is too long",
+        "length": "is the wrong length",
+        "pattern": {
+          "base": "is not in the expected format"
+        },
+        "phone": "must be a valid phone number for the country you selected",
+        "base": "must be text",
+        "objectId": "is not a valid reference",
+        "uri": "must be a valid link"
+      },
+      "number": {
+        "base": "must be a number",
+        "min": "is too small",
+        "max": "is too large"
+      },
+      "date": {
+        "min": "cannot be in the past",
+        "max": "is too far from check-in",
+        "base": "must be a valid date",
+        "greater": "must be later"
+      },
+      "object": {
+        "missing": "is missing required information",
+        "unknown": "is not allowed",
+        "base": "is not in the expected format"
+      },
+      "boolean": {
+        "base": "must be yes or no"
+      },
+      "array": {
+        "base": "must be a list",
+        "min": "needs more items",
+        "max": "has too many items"
+      },
+      "localizedText": "needs English text of the required length"
+    },
+    "fieldRules": {
+      "photos": {
+        "any": { "required": "Add at least one photo." },
+        "array": { "min": "A listing must keep at least one photo." }
+      },
+      "compound": {
+        "any": { "required": "Add the English compound name too." }
+      },
+      "password": {
+        "string": {
+          "pattern": {
+            "base": "must be at least 8 characters and include an uppercase letter, a lowercase letter, a number and one of # ? ! @ $ % ^ & * -"
+          }
+        }
+      },
+      "newPassword": {
+        "string": {
+          "pattern": {
+            "base": "must be at least 8 characters and include an uppercase letter, a lowercase letter, a number and one of # ? ! @ $ % ^ & * -"
+          }
+        }
+      },
+      "confirmPassword": {
+        "any": {
+          "only": "must match the password above"
+        }
+      },
+      "consent": {
+        "any": {
+          "required": "Please agree so our team can contact you.",
+          "only": "Please agree so our team can contact you."
+        }
+      },
+      "name": {
+        "string": {
+          "pattern": {
+            "base": "Names can't contain links."
+          }
+        }
+      },
+      "photoOrder": {
+        "any": {
+          "only": "The photo list changed. Reload and try again."
+        }
+      },
+      "budgetMax": {
+        "number": {
+          "min": "Must be at least the minimum budget."
+        }
+      },
+      "deliveryDate": {
+        "date": {
+          "max": "Delivery date is too far in the future."
+        }
+      }
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "phoneNumber": "Phone number",
+      "age": "Age",
+      "gender": "Gender",
+      "otp": "Verification code",
+      "newPassword": "New password",
+      "currentPassword": "Current password",
+      "amount": "Amount",
+      "rating": "Rating",
+      "comment": "Comment",
+      "title": "Title",
+      "price": "Price",
+      "capacity": "Capacity",
+      "date": "Date",
+      "tickets": "Tickets",
+      "guests": "Guests",
+      "_object": "Form",
+      "areaM2": "Area",
+      "gardenAreaM2": "Garden area",
+      "finishing": "Finishing",
+      "deliveryStatus": "Delivery",
+      "deliveryDate": "Delivery date",
+      "paymentMethod": "Payment method",
+      "downPaymentPercent": "Down payment",
+      "installmentYears": "Installment period",
+      "market": "Market",
+      "rentalPropertyId": "Linked rental",
+      "name": "Name",
+      "phone": "Phone",
+      "purposes": "Purpose",
+      "childrenCount": "Number of children",
+      "budgetMin": "Minimum budget",
+      "budgetMax": "Maximum budget",
+      "paymentPreference": "Payment preference",
+      "timeline": "Timeline",
+      "needsDetails": "Your needs",
+      "consent": "Consent",
+      "preferredContactTime": "Contact time",
+      "preferredContactMethod": "Contact method",
+      "body": "Note",
+      "soldPrice": "Sold price",
+      "type": "Type",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "description": "Description",
+      "compound": "Compound",
+      "photos": "Photos",
+      "photoOrder": "Photo order",
+      "message": "Message",
+      "priceMin": "Minimum price",
+      "priceMax": "Maximum price",
+      "lostReason": "Reason",
+      "rejectionReason": "Rejection reason",
+      "googleMapsUrl": "Google Maps link",
+      "lat": "Latitude",
+      "lng": "Longitude",
+      "note": "Note"
+    },
+    "SALE_LISTING_NOT_FOUND": "This listing isn't available.",
+    "SALE_LISTING_UNAVAILABLE": "This home is no longer taking enquiries.",
+    "SALE_LEAD_NOT_FOUND": "That lead no longer exists.",
+    "SALE_LINK_INVALID": "Pick one of your own rental listings to link.",
+    "SALE_LINK_CONFLICT": "That rental is already linked to another sale listing.",
+    "LEAD_LIMIT_REACHED": "You've sent a lot of enquiries today. Please try again tomorrow.",
+    "OWN_LISTING": "You can't register interest in your own listing.",
+    "NOTE_LIMIT_REACHED": "This lead has reached the note limit."
+  },
+  "forSale": {
+    "eyebrow": "For sale on the North Coast",
+    "title1": "Homes to",
+    "titleEm": "own",
+    "description": "Villas, chalets and apartments across the Sahel, listed with Just Sahel. Register interest and our team handles the rest — viewings, questions, negotiation.",
+    "listCta": "List your home for sale",
+    "resultCount_one": "{{n}} home",
+    "resultCount_other": "{{n}} homes",
+    "priceOnRequest": "Price on request",
+    "sold": "Sold",
+    "card": {
+      "beds_one": "{{n}} bd",
+      "beds_other": "{{n}} bd",
+      "baths_one": "{{n}} ba",
+      "baths_other": "{{n}} ba",
+      "area": "{{n}} m²",
+      "northCoast": "North Coast, Egypt",
+      "view": "View home"
+    },
+    "filters": {
+      "search": "Search homes for sale",
+      "searchPlaceholder": "Search by name or compound",
+      "type": "Property type",
+      "readyToMove": "Ready to move",
+      "installments": "Installments",
+      "more": "Filters",
+      "title": "Filter homes",
+      "compound": "Compound",
+      "compoundPlaceholder": "Any compound",
+      "compoundClear": "Clear compound",
+      "price": "Price",
+      "priceMin": "Minimum",
+      "priceMax": "Maximum",
+      "priceHint": "Homes with the price on request are hidden while a price range is set.",
+      "bedrooms": "Bedrooms",
+      "bedroomsMin_one": "{{n}}+ bedroom",
+      "bedroomsMin_other": "{{n}}+ bedrooms",
+      "fewerBedrooms": "Fewer bedrooms",
+      "moreBedrooms": "More bedrooms",
+      "any": "Any",
+      "finishing": "Finishing",
+      "clear": "Clear filters",
+      "apply": "Show homes",
+      "showResults_one": "Show {{n}} home",
+      "showResults_other": "Show {{n}} homes",
+      "activeCount_one": "{{n}} filter applied",
+      "activeCount_other": "{{n}} filters applied"
+    },
+    "sort": {
+      "label": "Sort by",
+      "newest": "Newest",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low",
+      "areaDesc": "Largest first"
+    },
+    "empty": {
+      "title": "No homes match yet",
+      "hint": "Try fewer filters or another compound.",
+      "hintNone": "New homes are listed every week — check back soon."
+    },
+    "error": {
+      "title": "We couldn't load the listings",
+      "hint": "Check your connection and try again.",
+      "retry": "Try again"
+    }
+  },
+  "saleDetail": {
+    "allListings": "All homes for sale",
+    "placeIn": "{{compound}}, North Coast",
+    "openInAdmin": "Open in admin",
+    "viewAllPhotos_one": "View {{n}} photo",
+    "viewAllPhotos_other": "View all {{n}} photos",
+    "photoN": "Photo {{n}}",
+    "facts": {
+      "type": "Type",
+      "area": "Built area",
+      "areaValue": "{{n}} m²",
+      "garden": "Garden",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "finishing": "Finishing"
+    },
+    "deliveryPayment": "Delivery &",
+    "deliveryPaymentEm": "payment",
+    "delivery": "Delivery",
+    "payment": "Payment",
+    "marketLabel": "Market",
+    "deliveryOn": "Delivery {{date}}",
+    "planTerms": "{{down}}% down · {{years}}",
+    "planYears_one": "{{n}} year",
+    "planYears_other": "{{n}} years",
+    "cashOr": "Cash, or {{terms}}",
+    "narrativeTitle": "About this",
+    "narrativeTitleEm": "home",
+    "alsoForRent": "Also available for nightly stays",
+    "alsoForRentPrice": "From {{price}} a night",
+    "alsoForRentCta": "See the stay",
+    "mapTitle": "Where it",
+    "mapTitleEm": "sits",
+    "openInMaps": "View on Google Maps",
+    "asideLabel": "Price and enquiry",
+    "askingPrice": "Asking price",
+    "listedWith": "Listed with Just Sahel",
+    "soldNotice": "This home has been sold.",
+    "soldHint": "Browse the other homes for sale — new ones are listed every week.",
+    "notFound": "This home isn't available",
+    "notFoundHint": "It may have been sold or taken down. The other listings are a click away.",
+    "loadError": "We couldn't load this home",
+    "loadErrorHint": "Check your connection and try again.",
+    "interestedCount_one": "Person interested",
+    "interestedCount_other": "People interested",
+    "views_one": "View",
+    "views_other": "Views",
+    "teamNote": "Our team contacts interested buyers for you and keeps you posted.",
+    "interestedCta": "I'm interested",
+    "edit": "Edit listing",
+    "resubmit": "Resubmit for review",
+    "resubmitted": "Sent back for review.",
+    "ownerBanner": {
+      "kicker": "Your listing",
+      "pending": "Our team is reviewing your listing. Only you can see this page until it is approved.",
+      "rejected": "Your listing needs changes before it can go live. Edit it, then resubmit.",
+      "live": "Your listing is live. Buyers register interest and our team follows up.",
+      "changed": "Your recent changes are live and waiting for a quick review by our team.",
+      "sold": "This listing is marked as sold.",
+      "archived": "This listing is archived and no longer public.",
+      "inactive": "This listing is paused by our team and hidden from buyers.",
+      "reason": "Reason:"
+    }
+  },
+  "saleLead": {
+    "kicker": "Register interest",
+    "title": "Interested in this",
+    "titleEm": "home?",
+    "help": "Our team will call you; your details are never shared with the seller.",
+    "yourDetails": "Your details",
+    "name": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "contactMethod": "Best way to reach you",
+    "contactTime": "Best time to call",
+    "lookingFor": "What are you looking for",
+    "lookingForHint": "Optional — helps us match you",
+    "purposes": "Buying to",
+    "household": "Household",
+    "children": "Children",
+    "childrenCount": "How many",
+    "elderly": "Elderly / accessibility needs",
+    "pets": "Pets",
+    "budget": "Budget",
+    "budgetFrom": "From",
+    "budgetTo": "To",
+    "payment": "Payment preference",
+    "timeline": "When are you buying",
+    "details": "Anything else we should know?",
+    "message": "Message to our team (optional)",
+    "charCount": "{{n}} / {{max}}",
+    "consent": "Just Sahel may contact me about this property.",
+    "submit": "I'm interested",
+    "submitting": "Sending…",
+    "successTitle": "Thank you",
+    "successBody": "We've emailed you a confirmation. Our team will contact you within 24 hours.",
+    "alreadyRegistered": "You already registered interest",
+    "alreadyRegisteredBody": "Our team has your details and will be in touch.",
+    "browseMore": "Browse more homes for sale",
+    "changeDetails": "Need to change something?",
+    "contactTeam": "Contact our team",
+    "unavailable": "This home is no longer taking enquiries.",
+    "errors": {
+      "name": "Enter your name (at least 2 characters).",
+      "phone": "Enter a valid phone number.",
+      "email": "Enter a valid email address.",
+      "generic": "We couldn't send your interest. Please try again."
+    }
+  },
+  "saleForm": {
+    "eyebrow": "List a home for sale",
+    "title": "Sell it with",
+    "titleEm": "us.",
+    "description": "Tell us about the unit. Our team reviews every listing, then handles every buyer enquiry for you — your contact details stay private.",
+    "editEyebrow": "Edit sale listing",
+    "editTitle": "Update your",
+    "editTitleEm": "listing.",
+    "editDescription": "Keep the facts current. Changes to a live listing go public straight away.",
+    "exit": "Exit",
+    "back": "Back",
+    "continue": "Continue",
+    "submit": "Submit for review",
+    "submitting": "Saving…",
+    "saveChanges": "Save changes",
+    "saveAndResubmit": "Save and resubmit",
+    "stepLabel": "Step {{current}} of {{total}}",
+    "steps": {
+      "basics": {
+        "eyebrow": "Basics",
+        "title": "The",
+        "titleEm": "essentials",
+        "description": "Name the unit, describe it and say what kind of home it is."
+      },
+      "details": {
+        "eyebrow": "Details",
+        "title": "Size, delivery and",
+        "titleEm": "price",
+        "description": "The facts buyers compare first. The price can stay private."
+      },
+      "photos": {
+        "eyebrow": "Photos",
+        "title": "Show the",
+        "titleEm": "place",
+        "description": "Daylight photos of every room, the view and the outside. The first photo is the cover."
+      }
+    },
+    "fields": {
+      "title": "Listing title",
+      "titlePlaceholder": "e.g. Sea-view villa in Marassi",
+      "titlePlaceholderAr": "Listing title in Arabic",
+      "description": "Description",
+      "descriptionPlaceholder": "Layout, view, finishing, what's included…",
+      "descriptionPlaceholderAr": "Describe the home in Arabic",
+      "compound": "Compound",
+      "compoundPlaceholder": "Search compounds",
+      "compoundClear": "Clear compound",
+      "compoundUseTyped": "Use “{{name}}” as a new compound",
+      "compoundNoResults": "No compound matches that name.",
+      "compoundName": "Compound name",
+      "compoundPlaceholderEn": "e.g. Hacienda Bay",
+      "compoundPlaceholderAr": "e.g. هاسيندا باي",
+      "type": "Property type",
+      "market": "Market",
+      "mapsUrl": "Google Maps link",
+      "mapsUrlPlaceholder": "https://maps.app.goo.gl/…",
+      "areaM2": "Built-up area",
+      "gardenAreaM2": "Garden area",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "finishing": "Finishing",
+      "deliveryStatus": "Delivery",
+      "deliveryDate": "Expected delivery month",
+      "paymentMethod": "Payment",
+      "downPaymentPercent": "Down payment",
+      "installmentYears": "Installment period",
+      "price": "Asking price",
+      "priceOnRequest": "Price on request"
+    },
+    "help": {
+      "bilingual": "Switch each field between EN and AR. Arabic is optional — leave it blank and Arabic visitors see your English text.",
+      "title": "Short and specific: type, view, compound.",
+      "description": "At least 10 characters in English.",
+      "compound": "Pick from the list, or type a new name.",
+      "market": "From the developer, or a resale by an owner.",
+      "mapsUrl": "Optional. Paste a Google Maps share link and we'll read the pin.",
+      "areaM2": "In square metres.",
+      "gardenAreaM2": "Optional, in square metres.",
+      "deliveryDate": "The month the developer expects to hand over.",
+      "downPaymentPercent": "Percent of the price, 0–100.",
+      "installmentYears": "From 1 to 15 years.",
+      "price": "Total price in Egyptian pounds.",
+      "photos": "At least {{min}}, up to {{max}}. Photos are resized and their location data removed before upload."
+    },
+    "priceOnRequestHelp": "Shown only to our team",
+    "units": {
+      "m2": "m²",
+      "years": "years"
+    },
+    "linkRental": {
+      "label": "Also listed for nightly stays?",
+      "none": "None",
+      "help": "Link your rental listing of the same unit — buyers can book a stay first.",
+      "noneAvailable": "You have no rental listings to link.",
+      "current": "Current linked rental"
+    },
+    "liveEditNote": "This listing is live. Your changes show right away, and our team gives them a quick review.",
+    "mapsResolving": "Reading the pin from your link…",
+    "mapsPreviewTitle": "Map preview",
+    "photos": {
+      "dropTitle": "Drop photos here",
+      "dropHint": "JPG, PNG or WebP · up to {{max}} photos",
+      "dropCta": "Choose photos",
+      "processing": "Preparing photos…",
+      "privacyNote": "Location data (GPS) is stripped from every photo before it leaves your device.",
+      "count": "{{n}} of {{max}} photos",
+      "primary": "Cover",
+      "makePrimary": "Make cover",
+      "moveEarlier": "Move earlier",
+      "moveLater": "Move later",
+      "remove": "Remove photo"
+    },
+    "photosPartial": "Some photos didn't upload — add them from Edit",
+    "decrease": "Decrease {{label}}",
+    "increase": "Increase {{label}}",
+    "draft": {
+      "restored": "We restored your unfinished listing.",
+      "discard": "Discard",
+      "keep": "Keep"
+    },
+    "success": {
+      "eyebrow": "Submitted",
+      "title": "Submitted for",
+      "titleEm": "review.",
+      "body": "Our team will review your listing and email you the result. Interested buyers are handled by Just Sahel — we'll keep you posted.",
+      "dashboard": "Go to dashboard",
+      "another": "List another",
+      "addPhotos": "Add the missing photos"
+    },
+    "savedToast": "Changes saved.",
+    "resubmittedToast": "Saved and sent back for review.",
+    "missing": "We couldn't find that listing",
+    "missingHint": "It may have been removed, or it belongs to another account.",
+    "locked": "This listing can't be edited",
+    "lockedHint": "Sold and archived listings are final.",
+    "viewListing": "View listing",
+    "errors": {
+      "title": "A few things need attention",
+      "titleEn": "Add an English title of at least {{min}} characters.",
+      "descriptionEn": "Add an English description of at least {{min}} characters.",
+      "compoundEn": "Add the English compound name too.",
+      "typeRequired": "Choose the property type.",
+      "marketRequired": "Choose developer or resale.",
+      "mapsUrlInvalid": "That doesn't look like a Google Maps link.",
+      "mapsUrlUnresolved": "We couldn't read a pin from that link. Open the place in Google Maps and copy the link again.",
+      "mapsUrlShortUnresolved": "We couldn't expand that short link. Paste the full Google Maps link instead.",
+      "areaRange": "Enter an area between {{min}} and {{max}} m².",
+      "gardenRange": "Enter a garden area up to {{max}} m².",
+      "finishingRequired": "Choose the finishing.",
+      "deliveryDateRequired": "Choose the expected delivery month.",
+      "deliveryDatePast": "The delivery month can't be in the past.",
+      "downPaymentRange": "Enter a down payment between 0 and 100%.",
+      "yearsRange": "Enter between 1 and 15 years.",
+      "priceRequired": "Enter the price, or mark it as price on request.",
+      "priceRange": "Enter a price between 1 and 5,000,000,000.",
+      "photosMin": "Add at least {{min}} photos.",
+      "photosOne": "Keep at least one photo.",
+      "photosMax": "Up to {{max}} photos per listing.",
+      "photoType": "{{name}} isn't a JPG, PNG or WebP image.",
+      "photoSize": "{{name}} is too large.",
+      "photoDecode": "{{name}} couldn't be read. Try another photo.",
+      "lastPhoto": "A listing must keep at least one photo.",
+      "submit": "We couldn't save your listing.",
+      "resubmit": "Saved, but we couldn't send it back for review. Resubmit from the listing page."
+    }
+  },
+  "saleEnums": {
+    "type": {
+      "VILLA": "Villa",
+      "TWIN_HOUSE": "Twin house",
+      "TOWNHOUSE": "Townhouse",
+      "CHALET": "Chalet",
+      "APARTMENT": "Apartment",
+      "PENTHOUSE": "Penthouse",
+      "DUPLEX": "Duplex",
+      "STUDIO": "Studio",
+      "CABIN": "Cabin",
+      "LAND": "Land"
+    },
+    "finishing": {
+      "CORE_SHELL": "Core & shell",
+      "SEMI_FINISHED": "Semi-finished",
+      "FULLY_FINISHED": "Fully finished",
+      "FURNISHED": "Furnished"
+    },
+    "delivery": {
+      "READY": "Ready to move",
+      "UNDER_CONSTRUCTION": "Under construction"
+    },
+    "payment": {
+      "CASH": "Cash",
+      "INSTALLMENTS": "Installments",
+      "CASH_OR_INSTALLMENTS": "Cash or installments"
+    },
+    "market": {
+      "PRIMARY": "From the developer",
+      "RESALE": "Resale"
+    },
+    "purpose": {
+      "LIVE_IN": "Live in",
+      "INVESTMENT": "Investment",
+      "SUMMER_HOME": "Summer home",
+      "RENT_OUT": "Rent it out"
+    },
+    "leadPayment": {
+      "CASH": "Cash",
+      "INSTALLMENTS": "Installments",
+      "EITHER": "Either"
+    },
+    "timeline": {
+      "NOW": "Now",
+      "WITHIN_3_MONTHS": "Within 3 months",
+      "SIX_MONTHS_PLUS": "6+ months"
+    },
+    "contactTime": {
+      "MORNING": "Morning",
+      "AFTERNOON": "Afternoon",
+      "EVENING": "Evening",
+      "ANYTIME": "Anytime"
+    },
+    "contactMethod": {
+      "PHONE": "Phone",
+      "WHATSAPP": "WhatsApp",
+      "EMAIL": "Email"
+    },
+    "listingStatus": {
+      "PENDING": "Pending review",
+      "APPROVED": "Live",
+      "REJECTED": "Needs changes",
+      "SOLD": "Sold",
+      "ARCHIVED": "Archived"
+    },
+    "leadStatus": {
+      "NEW": "New",
+      "CONTACTED": "Contacted",
+      "VIEWING_SCHEDULED": "Viewing scheduled",
+      "NEGOTIATING": "Negotiating",
+      "WON": "Won",
+      "LOST": "Lost"
+    }
+  }
+}

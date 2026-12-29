@@ -53,6 +53,8 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
   late Future<List<Compound>> _compounds;
   late ScrollController _scrollController;
   final ValueNotifier<double> _scrollNotifier = ValueNotifier<double>(0.0);
+  final GlobalKey _heroKey = GlobalKey();
+  final ValueNotifier<double?> _heroHeightNotifier = ValueNotifier<double?>(null);
 
   String _selectedDestination = '';
   String _selectedStay = '';
@@ -170,7 +172,21 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     _newsletterEmail.dispose();
     _scrollController.dispose();
     _scrollNotifier.dispose();
+    _heroHeightNotifier.dispose();
     super.dispose();
+  }
+
+  void _measureHeroHeight() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final box = _heroKey.currentContext?.findRenderObject() as RenderBox?;
+      if (box != null && box.hasSize) {
+        final height = box.size.height;
+        if (_heroHeightNotifier.value != height) {
+          _heroHeightNotifier.value = height;
+        }
+      }
+    });
   }
 
   Future<void> _subscribe() async {
@@ -697,9 +713,11 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
   @override
   Widget build(BuildContext context) {
     final topPadding = MediaQuery.of(context).padding.top;
-    const double initialSearchBarY =
-        250.0; // Pushes the search bar overlap with bottom of Hero
+    final double estimatedHeroHeight = topPadding + 265.0;
     final double stickyY = topPadding + 12.0;
+    if (_currentTab == 'EXPLORE') {
+      _measureHeroHeight();
+    }
 
     return Scaffold(
       backgroundColor: Colors.white,
@@ -787,9 +805,14 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
           // STICKY FLOATING SEARCH BAR
           if (_currentTab == 'EXPLORE' ||
               (_currentTab == 'STAYS' && _staysMode == 'STAYS'))
-            ValueListenableBuilder<double>(
-              valueListenable: _scrollNotifier,
-              builder: (context, scrollOffset, child) {
+            AnimatedBuilder(
+              animation: Listenable.merge([_scrollNotifier, _heroHeightNotifier]),
+              builder: (context, child) {
+                final double scrollOffset = _scrollNotifier.value;
+                final double heroHeight =
+                    _heroHeightNotifier.value ?? estimatedHeroHeight;
+                // Overlap the bottom of the hero by half the 64px search bar.
+                final double initialSearchBarY = heroHeight - 32.0;
                 final double startY = _currentTab == 'EXPLORE'
                     ? initialSearchBarY
                     : (topPadding + 160.0 + _staysSegmentHeight);
@@ -836,7 +859,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
   Widget _buildHeroSection(BuildContext context) {
     final topPadding = MediaQuery.of(context).padding.top;
     return Container(
-      height: 283,
+      key: _heroKey,
       width: double.infinity,
       decoration: const BoxDecoration(
         borderRadius: BorderRadius.only(
@@ -866,10 +889,10 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
             ],
           ),
         ),
-        padding: EdgeInsets.fromLTRB(18, topPadding + 16, 18, 28),
+        padding: EdgeInsets.fromLTRB(18, topPadding + 16, 18, 42),
         child: Column(
+          mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             Row(mainAxisAlignment: MainAxisAlignment.end, children: [
               if (_account == null)
@@ -1012,6 +1035,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                 ),
               ],
             ),
+            const SizedBox(height: 14),
             // Hero Texts
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,

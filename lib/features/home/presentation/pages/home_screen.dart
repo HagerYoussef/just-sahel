@@ -1,6 +1,7 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../../../core/theme/app_fonts.dart';
 import 'package:project_2/features/auth/presentation/pages/login_screen.dart';
 import 'package:project_2/features/profile/presentation/pages/profile_screen.dart';
@@ -2584,7 +2585,10 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
                 ),
               ),
               _ScaleOnTap(
-                onTap: () {},
+                onTap: () => launchUrl(
+                  Uri.parse('https://justsahel.com/properties'),
+                  mode: LaunchMode.externalApplication,
+                ),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
@@ -2905,7 +2909,10 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
 
           // Button
           _ScaleOnTap(
-            onTap: () {},
+            onTap: () => launchUrl(
+              Uri.parse('https://justsahel.com/contact'),
+              mode: LaunchMode.externalApplication,
+            ),
             child: Container(
               width: double.infinity,
               padding: const EdgeInsets.symmetric(vertical: 14),

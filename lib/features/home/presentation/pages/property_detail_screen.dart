@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import '../../../../core/theme/app_fonts.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../data/models/property_model.dart';
@@ -238,7 +239,19 @@ class _PropertyDetailScreenState extends State<PropertyDetailScreen> {
                     Row(
                       children: [
                         GestureDetector(
-                          onTap: () {},
+                          onTap: () async {
+                            final id = widget.property?.id ?? '';
+                            final url = id.isNotEmpty
+                                ? 'https://justsahel.com/properties/$id'
+                                : 'https://justsahel.com/properties';
+                            await Clipboard.setData(ClipboardData(text: url));
+                            if (!context.mounted) return;
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              SnackBar(
+                                content: Text(AppLocalizations.of(context).app('pd.linkCopied')),
+                              ),
+                            );
+                          },
                           child: Container(
                             padding: const EdgeInsets.all(10),
                             decoration: BoxDecoration(

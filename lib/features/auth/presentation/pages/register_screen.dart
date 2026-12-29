@@ -1,5 +1,7 @@
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../../../core/theme/app_fonts.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../../core/theme/app_colors.dart';
@@ -31,9 +33,21 @@ class _RegisterScreenState extends State<RegisterScreen> {
   bool _agreed = false;
   bool _loading = false;
   String? _registeredEmail;
+  late final TapGestureRecognizer _termsTap = TapGestureRecognizer()
+    ..onTap = () => launchUrl(
+          Uri.parse('https://justsahel.com/terms'),
+          mode: LaunchMode.externalApplication,
+        );
+  late final TapGestureRecognizer _privacyTap = TapGestureRecognizer()
+    ..onTap = () => launchUrl(
+          Uri.parse('https://justsahel.com/privacy'),
+          mode: LaunchMode.externalApplication,
+        );
 
   @override
   void dispose() {
+    _termsTap.dispose();
+    _privacyTap.dispose();
     for (final controller in [_firstName, _lastName, _email, _password, _confirm, _phone, _age]) {
       controller.dispose();
     }
@@ -346,9 +360,25 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       style: AppFonts.manrope(fontSize: 11, color: const Color(0xFF2C1113)),
                       children: [
                         const TextSpan(text: 'I agree to the '),
-                        TextSpan(text: AppLocalizations.of(context).t('auth.register.termsService', fallback: 'Terms of Service'), style: AppFonts.manrope(fontWeight: FontWeight.bold, color: const Color(0xFF711E20))),
+                        TextSpan(
+                          text: AppLocalizations.of(context).t('auth.register.termsService', fallback: 'Terms of Service'),
+                          style: AppFonts.manrope(
+                            fontWeight: FontWeight.bold,
+                            color: const Color(0xFF711E20),
+                            decoration: TextDecoration.underline,
+                          ),
+                          recognizer: _termsTap,
+                        ),
                         const TextSpan(text: ' and '),
-                        TextSpan(text: AppLocalizations.of(context).t('auth.register.privacyPolicy', fallback: 'Privacy Policy'), style: AppFonts.manrope(fontWeight: FontWeight.bold, color: const Color(0xFF711E20))),
+                        TextSpan(
+                          text: AppLocalizations.of(context).t('auth.register.privacyPolicy', fallback: 'Privacy Policy'),
+                          style: AppFonts.manrope(
+                            fontWeight: FontWeight.bold,
+                            color: const Color(0xFF711E20),
+                            decoration: TextDecoration.underline,
+                          ),
+                          recognizer: _privacyTap,
+                        ),
                         const TextSpan(text: '.'),
                       ],
                     ),

@@ -645,4 +645,17 @@ const Map<String, Map<String, String>> appStrings = {
     'en': 'Could not open the privacy policy.',
     'ar': 'تعذّر فتح سياسة الخصوصية.',
   },
+  'profile.contactEmail': {'en': 'Email concierge', 'ar': 'راسل الكونسيرج'},
+  'profile.contactPhone': {'en': 'Call concierge', 'ar': 'اتصل بالكونسيرج'},
+  'profile.contactWhatsapp': {'en': 'WhatsApp concierge', 'ar': 'واتساب الكونسيرج'},
+  'profile.contactWeb': {'en': 'Visit support page', 'ar': 'زيارة صفحة الدعم'},
+  'profile.terms': {'en': 'Terms of Service', 'ar': 'شروط الخدمة'},
+  'profile.contactOpenError': {
+    'en': 'Could not open this contact option.',
+    'ar': 'تعذّر فتح وسيلة التواصل.',
+  },
+  'pd.linkCopied': {
+    'en': 'Property link copied to clipboard.',
+    'ar': 'تم نسخ رابط العقار.',
+  },
 };

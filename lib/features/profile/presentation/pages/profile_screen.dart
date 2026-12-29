@@ -661,9 +661,17 @@ class _ProfileScreenState extends State<ProfileScreen> {
           icon: Icons.support_agent,
           title: AppLocalizations.of(context).app('profile.contactUs'),
           subtitle: AppLocalizations.of(context).app('profile.contactUsSub'),
-          onTap: () {
-            // Contact us logic here
-          },
+          onTap: _openContactUs,
+        ),
+        const Divider(height: 1, color: Color(0xFFF0EBE6)),
+        _buildSettingsTile(
+          icon: Icons.description_outlined,
+          title: AppLocalizations.of(context).app('profile.terms'),
+          subtitle: 'justsahel.com/terms',
+          onTap: () => _launchExternal(
+            Uri.parse('https://justsahel.com/terms'),
+            'profile.privacyOpenError',
+          ),
         ),
         const Divider(height: 1, color: Color(0xFFF0EBE6)),
         _buildSettingsTile(
@@ -724,23 +732,106 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 
-  Future<void> _openPrivacyPolicy() async {
-    final opened = await launchUrl(
-      Uri.parse('https://justsahel.com/privacy'),
-      mode: LaunchMode.externalApplication,
-    );
+  Future<void> _launchExternal(Uri uri, String errorKey) async {
+    final opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
     if (!opened && mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text(
-            AppLocalizations.of(context).t(
-              'profile.privacyOpenError',
-              fallback: 'Could not open the privacy policy.',
-            ),
-          ),
+          content: Text(AppLocalizations.of(context).app(errorKey)),
         ),
       );
     }
+  }
+
+  Future<void> _openPrivacyPolicy() => _launchExternal(
+        Uri.parse('https://justsahel.com/privacy'),
+        'profile.privacyOpenError',
+      );
+
+  Future<void> _openContactUs() async {
+    final l10n = AppLocalizations.of(context);
+    await showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: const Color(0xFFFDFBF7),
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+      ),
+      builder: (sheetContext) {
+        return SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(24, 20, 24, 16),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.app('profile.contactUs').toUpperCase(),
+                  style: AppFonts.manrope(
+                    fontSize: 12,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 2,
+                    color: AppColors.onSurfaceVariant.withOpacity(0.6),
+                  ),
+                ),
+                const SizedBox(height: 8),
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.mail_outline, color: Color(0xFF711E20)),
+                  title: Text(l10n.app('profile.contactEmail')),
+                  subtitle: const Text('hello@justsahel.com'),
+                  onTap: () {
+                    Navigator.of(sheetContext).pop();
+                    _launchExternal(
+                      Uri.parse('mailto:hello@justsahel.com'),
+                      'profile.contactOpenError',
+                    );
+                  },
+                ),
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.phone_outlined, color: Color(0xFF711E20)),
+                  title: Text(l10n.app('profile.contactPhone')),
+                  subtitle: const Text('+20 100 240 0000'),
+                  onTap: () {
+                    Navigator.of(sheetContext).pop();
+                    _launchExternal(
+                      Uri.parse('tel:+201002400000'),
+                      'profile.contactOpenError',
+                    );
+                  },
+                ),
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.chat_outlined, color: Color(0xFF711E20)),
+                  title: Text(l10n.app('profile.contactWhatsapp')),
+                  subtitle: const Text('WhatsApp'),
+                  onTap: () {
+                    Navigator.of(sheetContext).pop();
+                    _launchExternal(
+                      Uri.parse('https://wa.me/201002400000'),
+                      'profile.contactOpenError',
+                    );
+                  },
+                ),
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.open_in_new, color: Color(0xFF711E20)),
+                  title: Text(l10n.app('profile.contactWeb')),
+                  subtitle: const Text('justsahel.com/contact'),
+                  onTap: () {
+                    Navigator.of(sheetContext).pop();
+                    _launchExternal(
+                      Uri.parse('https://justsahel.com/contact'),
+                      'profile.contactOpenError',
+                    );
+                  },
+                ),
+              ],
+            ),
+          ),
+        );
+      },
+    );
   }
 
   Future<void> _deleteAccount() async {

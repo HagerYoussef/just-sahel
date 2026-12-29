@@ -353,7 +353,7 @@ class _UserDashboardScreenState extends State<UserDashboardScreen> {
         ),
         const SizedBox(width: 12),
         ElevatedButton.icon(
-          onPressed: () {},
+          onPressed: () => Navigator.of(context).popUntil((route) => route.isFirst),
           icon: const Icon(Icons.explore_outlined, size: 16),
           label: Text(
             AppLocalizations.of(context).app('member.explore'),
@@ -446,28 +446,6 @@ class _UserDashboardScreenState extends State<UserDashboardScreen> {
                 ),
               ),
             ],
-          ),
-          if (isMobile) const SizedBox(height: 24),
-          ElevatedButton.icon(
-            onPressed: () {},
-            icon: const Icon(Icons.account_balance_wallet_outlined, size: 16, color: Color(0xFF2C1113)),
-            label: Text(
-              AppLocalizations.of(context).app('wallet.topUp'),
-              style: AppFonts.manrope(
-                fontSize: 10,
-                fontWeight: FontWeight.bold,
-                letterSpacing: 1,
-                color: const Color(0xFF2C1113),
-              ),
-            ),
-            style: ElevatedButton.styleFrom(
-              backgroundColor: Colors.white,
-              elevation: 0,
-              padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(100),
-              ),
-            ),
           ),
         ],
       ),

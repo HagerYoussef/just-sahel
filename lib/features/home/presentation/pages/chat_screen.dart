@@ -379,11 +379,6 @@ class _ChatScreenState extends State<ChatScreen> {
                 ),
               ],
             ),
-          const Spacer(),
-          IconButton(
-            icon: const Icon(Icons.more_vert, color: Color(0xFF711E20)),
-            onPressed: () {},
-          ),
         ],
       ),
     );
@@ -573,10 +568,6 @@ class _ChatScreenState extends State<ChatScreen> {
           ),
           child: Row(
             children: [
-              IconButton(
-                icon: const Icon(Icons.add_circle_outline, color: Color(0xFF711E20), size: 24),
-                onPressed: () {},
-              ),
               Expanded(
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 16),
